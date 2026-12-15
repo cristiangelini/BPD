@@ -43,7 +43,7 @@ func use(cop: Cop) -> void:
 	elif cop and _seeds(cop):
 		feed()
 	else:
-		say("PARROT_LINE_%d" % (_lines_said % LINES))
+		say("ZOO_PARROT_LINE_%d" % (_lines_said % LINES))
 		_lines_said += 1
 
 
@@ -56,7 +56,7 @@ func feed() -> void:
 		var smell := tr("SMELL_" + str(case.culprit().smell)).to_upper()
 		say(tr("PARROT_SAW") % [smell, smell], 6.0)
 	else:
-		say("PARROT_SAW_NOTHING")
+		say("ZOO_PARROT_SAW_NOTHING")
 
 
 ## The camera's flash: he learns the word and says nothing else.

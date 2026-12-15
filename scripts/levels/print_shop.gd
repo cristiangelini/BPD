@@ -22,7 +22,7 @@ const OWNER_SCENE := preload("res://scenes/npc/print_shop_owner.tscn")
 const NOTE_SCENE := preload("res://scenes/props/clue_note.tscn")
 ## Every story the print shop can be suspected of (allanamiento-imprenta.md, "Las historias"): SUSPECT_<id> names it
 ## and CLUE_SUSPECT_<id> is the clue that hints at it.
-const SUSPICION_POOL := ["fake_bills", "fake_tickets", "fake_diplomas", "stolen_book", "fake_stickers", "fake_fines"]
+const SUSPICION_POOL := ["fake_bills", "concert_tickets", "fake_diplomas", "stolen_book", "fake_stickers", "fake_fines"]
 const TIP_BRIEFING: PackedStringArray = ["BRIEF_1_1_A", "BRIEF_PRINT_SHOP_TIP_B", "BRIEF_TIP_C",
 	"BRIEF_PRINT_SHOP_TIP_D", "BRIEF_PRINT_SHOP_TIP_E"]
 ## The stories the print shop can tell, like Nursery.STORIES: what the comisario says once it's guessed, its "find it"
@@ -40,8 +40,8 @@ const STORIES := {
 		"extra_keys": ["OBJ_EXTRA_BILL_LOUPE", "OBJ_EXTRA_GREEN_INK"],
 		"rig": preload("res://scripts/case/print_shop/fake_bills_rig.gd"),
 	},
-	"fake_tickets": {
-		"briefing": ["BRIEF_RIGHT", "BRIEF_FAKE_TICKETS_B", "BRIEF_FAKE_TICKETS_C", "BRIEF_FAKE_TICKETS_D"],
+	"concert_tickets": {
+		"briefing": ["BRIEF_RIGHT", "BRIEF_CONCERT_TICKETS_B", "BRIEF_CONCERT_TICKETS_C", "BRIEF_CONCERT_TICKETS_D"],
 		"find": "OBJ_FIND_TICKET_BOX",
 		"main_hidden": true,
 		"hidden": [preload("res://scenes/props/ticket_box.tscn"), preload("res://scenes/props/concert_poster.tscn"),
@@ -49,7 +49,7 @@ const STORIES := {
 		"half_heights": [0.125, 0.04, 0.06],
 		"heavy": [false, false, false],
 		"extra_keys": ["OBJ_EXTRA_CONCERT_POSTER", "OBJ_EXTRA_VIP_STAMP"],
-		"rig": preload("res://scripts/case/print_shop/fake_tickets_rig.gd"),
+		"rig": preload("res://scripts/case/print_shop/print_shop_tickets_rig.gd"),
 	},
 	"fake_diplomas": {
 		"briefing": ["BRIEF_RIGHT", "BRIEF_FAKE_DIPLOMAS_B", "BRIEF_FAKE_DIPLOMAS_C", "BRIEF_FAKE_DIPLOMAS_D"],

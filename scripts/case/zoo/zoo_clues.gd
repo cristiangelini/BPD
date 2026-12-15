@@ -32,7 +32,7 @@ func _ready() -> void:
 	var who := case.culprit()
 	glass = EmptyFrame.new(GLASS_PRINTS_SIZE)
 	glass.name = "GlassPrints"
-	glass.look = "GLASS"
+	glass.look = "PENGUIN_GLASS"
 	glass.case = case
 	glass.has_prints = plan.clues.has("prints")
 	glass.position = GLASS_PRINTS_AT

@@ -72,7 +72,7 @@ func test_with_nothing_heard_he_says_nothing_useful() -> void:
 	place.parrot.clue_speech = ""
 	place.cookie_jar.use(cop)
 	place.parrot.use(cop)
-	assert_eq(place.parrot.said(), "PARROT_NOTHING")
+	assert_eq(place.parrot.said(), "PAWN_PARROT_NOTHING")
 
 
 func test_he_squawks_now_and_then() -> void:

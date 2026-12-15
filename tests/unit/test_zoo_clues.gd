@@ -53,7 +53,7 @@ func test_the_glass_prints_are_taken_or_cleaned() -> void:
 	var case: CrimeSceneCase = made[1]
 	var cop: Cop = made[2]
 	assert_eq(zoo.room(zoo.clues.glass.global_position), "grounds", "on the visitors' side of the glass")
-	assert_eq(zoo.clues.glass.dusted(cop), "PRINTS_GLASS")
+	assert_eq(zoo.clues.glass.dusted(cop), "PRINTS_PENGUIN_GLASS")
 	assert_true(case.clues_found.has("prints"))
 	made = _zoo_case(_seed_with("prints"))
 	zoo = made[0]

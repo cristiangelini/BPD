@@ -9695,13 +9695,13 @@ OBJ_FIND_BILLS_PLATE,Llevarse la plancha de los billetes de mentira,Take the fak
 OBJ_EXTRA_BILL_LOUPE,Extra: la lupa de billetes,Extra: the bill magnifier,Extra: a lupa de notas
 OBJ_EXTRA_GREEN_INK,Extra: el tarro de tinta verde,Extra: the tin of green ink,Extra: a lata de tinta verde
 SUSPECT_fake_bills,Los billetes de mentira,The fake bills,As notas falsas
-SUSPECT_fake_tickets,Las entradas truchas,The fake tickets,Os ingressos falsos
+SUSPECT_concert_tickets,Las entradas truchas,The fake tickets,Os ingressos falsos
 SUSPECT_fake_diplomas,Los diplomas falsos,The fake diplomas,Os diplomas falsos
 SUSPECT_stolen_book,El libro robado,The stolen book,O livro roubado
 SUSPECT_fake_stickers,Las figuritas truchas,The fake stickers,As figurinhas falsas
 SUSPECT_fake_fines,Las multas falsas,The fake fines,As multas falsas
 CLUE_SUSPECT_fake_bills,"Un pedido: «Papel con hilo de seguridad: 10 resmas. Tinta verde: toda la que haya».","An order: «Paper with a security thread: 10 reams. Green ink: all there is».","Um pedido: «Papel com fio de segurança: 10 resmas. Tinta verde: toda que tiver»."
-CLUE_SUSPECT_fake_tickets,"Un afiche a medio imprimir: «Recital de Los Desafinados. Entradas agotadas. ¿O no?».","A half-printed poster: «Los Desafinados live. Sold out. Or not?».","Um cartaz pela metade: «Show dos Desafinados. Ingressos esgotados. Ou não?»."
+CLUE_SUSPECT_concert_tickets,"Un afiche a medio imprimir: «Recital de Los Desafinados. Entradas agotadas. ¿O no?».","A half-printed poster: «Los Desafinados live. Sold out. Or not?».","Um cartaz pela metade: «Show dos Desafinados. Ingressos esgotados. Ou não?»."
 CLUE_SUSPECT_fake_diplomas,"Una prueba de imprenta: «Diploma de Doctor en ______. Firma: cualquiera».","A printer's proof: «Diploma of Doctor of ______. Signed: anyone».","Uma prova de gráfica: «Diploma de Doutor em ______. Assinatura: qualquer uma»."
 CLUE_SUSPECT_stolen_book,"Una hoja escrita a máquina: «Capítulo 1. Era una noche oscura...» y una firma tachada.","A typewritten page: «Chapter 1. It was a dark night...» and a crossed-out signature.","Uma folha datilografada: «Capítulo 1. Era uma noite escura...» e uma assinatura riscada."
 CLUE_SUSPECT_fake_stickers,"Un sobre de figuritas abierto y una nota: «La difícil, la 77. Imprimir mil».","An open sticker pack and a note: «The rare one, number 77. Print a thousand».","Um pacote de figurinhas aberto e um bilhete: «A difícil, a 77. Imprimir mil»."
@@ -9718,13 +9718,13 @@ PRINT_SHOP_BAD_BILL,¡Un billete con su cara!,A bill with his face!,Uma nota com
 PRINT_SHOP_BILL_FACE,1000 RENGLONES,1000 RENGLONES,1000 RENGLONES
 CRIME_owner_print_shop,"¡Novatos! Ayer se trajeron a Don Renglón, el dueño de La Tinta Loca, y lo tenemos en la sala de interrogatorio. Algo escondió en la imprenta que no encontraron.","Rookies! Yesterday you brought in Don Renglón, the owner of La Tinta Loca, and we have him in the interrogation room. He hid something at the print shop that you didn't find.","Novatos! Ontem vocês trouxeram o Seu Renglón, o dono da La Tinta Loca, e ele está na sala de interrogatório. Ele escondeu algo na gráfica que vocês não acharam."
 CONFESS_owner_print_shop,"¡Está bien! ¡Fui yo! Pero reconozcan que el trabajo estaba impecable. Sin una sola errata.","Fine! It was me! But admit the work was flawless. Not a single typo.","Tá bom! Fui eu! Mas reconheçam que o trabalho estava impecável. Sem um único erro."
-BRIEF_FAKE_TICKETS_B,"Don Renglón imprime entradas truchas para el recital de Los Desafinados. Las entradas estaban agotadas... hasta ayer.","Don Renglón prints fake tickets for Los Desafinados' concert. It was sold out... until yesterday.","O Seu Renglón imprime ingressos falsos para o show dos Desafinados. Estavam esgotados... até ontem."
-BRIEF_FAKE_TICKETS_C,"Traigan la caja de entradas en el baúl del patrullero. Y no le den ninguna a los fans de la puerta.","Bring the box of tickets in the patrol car's trunk. And don't give any to the fans at the door.","Tragam a caixa de ingressos no porta-malas da viatura. E não deem nenhum para os fãs da porta."
-BRIEF_FAKE_TICKETS_D,"Si encuentran el afiche del recital o el sello de «VIP», mejor: todo suma.","If you find the concert poster or the «VIP» stamp, even better: it all counts.","Se acharem o cartaz do show ou o carimbo de «VIP», melhor: tudo conta."
+BRIEF_CONCERT_TICKETS_B,"Don Renglón imprime entradas truchas para el recital de Los Desafinados. Las entradas estaban agotadas... hasta ayer.","Don Renglón prints fake tickets for Los Desafinados' concert. It was sold out... until yesterday.","O Seu Renglón imprime ingressos falsos para o show dos Desafinados. Estavam esgotados... até ontem."
+BRIEF_CONCERT_TICKETS_C,"Traigan la caja de entradas en el baúl del patrullero. Y no le den ninguna a los fans de la puerta.","Bring the box of tickets in the patrol car's trunk. And don't give any to the fans at the door.","Tragam a caixa de ingressos no porta-malas da viatura. E não deem nenhum para os fãs da porta."
+BRIEF_CONCERT_TICKETS_D,"Si encuentran el afiche del recital o el sello de «VIP», mejor: todo suma.","If you find the concert poster or the «VIP» stamp, even better: it all counts.","Se acharem o cartaz do show ou o carimbo de «VIP», melhor: tudo conta."
 OBJ_FIND_TICKET_BOX,Llevarse la caja de entradas truchas,Take the box of fake tickets,Levar a caixa de ingressos falsos
 OBJ_EXTRA_CONCERT_POSTER,Extra: el afiche del recital,Extra: the concert poster,Extra: o cartaz do show
 OBJ_EXTRA_VIP_STAMP,Extra: el sello de «VIP»,Extra: the «VIP» stamp,Extra: o carimbo de «VIP»
-TIPITO_CLUE_fake_tickets,"¡Gracias! Vi a Don Renglón esconder algo %s. Y desde ayer hay una fila de fans en la puerta.","Thanks! I saw Don Renglón hide something %s. And since yesterday there's a line of fans at the door.","Obrigado! Vi o Seu Renglón esconder algo %s. E desde ontem tem uma fila de fãs na porta."
+TIPITO_CLUE_concert_tickets,"¡Gracias! Vi a Don Renglón esconder algo %s. Y desde ayer hay una fila de fans en la puerta.","Thanks! I saw Don Renglón hide something %s. And since yesterday there's a line of fans at the door.","Obrigado! Vi o Seu Renglón esconder algo %s. E desde ontem tem uma fila de fãs na porta."
 CLUE_TICKET_SOLE,"Se te pegó una entrada del recital en la suela. Estaba tirada justo donde pisaste.","A concert ticket got stuck to your sole. It was lying right where you stepped.","Um ingresso do show grudou na sua sola. Estava jogado bem onde você pisou."
 HINT_TICKET_SOLE,¡Se te pegó algo en la suela! Una entrada del recital...,Something stuck to your sole! A concert ticket...,Algo grudou na sua sola! Um ingresso do show...
 PRINT_SHOP_FANS_SCREAM,¡¡Aaah!! ¿Hay entradas?,Aaah!! Any tickets?,Aaah!! Tem ingresso?
@@ -9832,7 +9832,7 @@ HINT_PAWN_COOKIE,"Una galletita para el loro. Dicen que con hambre no habla.","A
 PROMPT_PAWN_PARROT,"E: hablarle al loro","E: talk to the parrot","E: falar com o papagaio"
 PROMPT_PAWN_PARROT_FEED,"E: darle la galletita al loro","E: give the parrot the cookie","E: dar o biscoito ao papagaio"
 PARROT_WANTS_COOKIE,"«¡Rrrr! ¡Galletita! ¡Galletita!»","“Rrrk! Cookie! Cookie!”","“Rrrr! Biscoito! Biscoito!”"
-PARROT_NOTHING,"«¡Rrrr! ¡Todo tiene precio! ¡Rrrr!»","“Rrrk! Everything has a price! Rrrk!”","“Rrrr! Tudo tem preço! Rrrr!”"
+PAWN_PARROT_NOTHING,"«¡Rrrr! ¡Todo tiene precio! ¡Rrrr!»","“Rrrk! Everything has a price! Rrrk!”","“Rrrr! Tudo tem preço! Rrrr!”"
 PARROT_SQUAWK_1,"«¡Vendido! ¡Rrrr!»","“Sold! Rrrk!”","“Vendido! Rrrr!”"
 PARROT_SQUAWK_2,"«¡Le hago un favor! ¡Rrrr!»","“I'm doing you a favor! Rrrk!”","“Estou te fazendo um favor! Rrrr!”"
 PARROT_SQUAWK_3,"«¡Con intereses! ¡Con intereses!»","“With interest! With interest!”","“Com juros! Com juros!”"
@@ -9950,10 +9950,10 @@ CONFESS_owner_pawn_shop,"¡Está bien, fui yo! ¿Cuánto me dan por la confesió
 "ZOO_DIRECTOR_LINE_3","A la hora de comer se abre una reja. No se asusten. Bueno, un poquito sí.","At feeding time a gate opens. Don't be scared. Well, a little.","Na hora de comer abre-se um portão. Não se assustem. Bom, um pouquinho sim."
 "ZOO_DIRECTOR_LINE_4","El zoológico no cierra. Ni por un robo, ni por la lluvia, ni por ustedes.","The zoo doesn't close. Not for a theft, not for rain, not for you.","O zoológico não fecha. Nem por um roubo, nem pela chuva, nem por vocês."
 "PROMPT_ZOO_PARROT","E: hablar con Don Pico","E: talk to Don Pico","E: falar com Dom Pico"
-"PARROT_LINE_0","¡Hola, hola! ¡Policía, policía!","Hello, hello! Police, police!","Olá, olá! Polícia, polícia!"
-"PARROT_LINE_1","¡Copito lindo! ¡Copito lindo!","Pretty Copito! Pretty Copito!","Copito lindo! Copito lindo!"
-"PARROT_LINE_2","¡Semillas! ¡Quiero semillas! ¡Semillas y hablo!","Seeds! I want seeds! Seeds and I'll talk!","Sementes! Quero sementes! Sementes e eu falo!"
-"PARROT_LINE_3","¡Shhh! ¡Shhh! ¡Que nadie se entere!","Shhh! Shhh! Nobody must know!","Shhh! Shhh! Ninguém pode saber!"
+"ZOO_PARROT_LINE_0","¡Hola, hola! ¡Policía, policía!","Hello, hello! Police, police!","Olá, olá! Polícia, polícia!"
+"ZOO_PARROT_LINE_1","¡Copito lindo! ¡Copito lindo!","Pretty Copito! Pretty Copito!","Copito lindo! Copito lindo!"
+"ZOO_PARROT_LINE_2","¡Semillas! ¡Quiero semillas! ¡Semillas y hablo!","Seeds! I want seeds! Seeds and I'll talk!","Sementes! Quero sementes! Sementes e eu falo!"
+"ZOO_PARROT_LINE_3","¡Shhh! ¡Shhh! ¡Que nadie se entere!","Shhh! Shhh! Nobody must know!","Shhh! Shhh! Ninguém pode saber!"
 "BRIEF_ZOO_B","Solo los seis cuidadores tienen llave del recinto, y los seis andan con el mismo mameluco, las mismas botas y la misma gorra. Armen la ficha de cada uno y tráiganme un nombre.","Only the six keepers have a key to the enclosure, and all six wear the same overalls, the same boots and the same cap. Make each one's file and bring me a name.","Só os seis tratadores têm a chave do recinto, e os seis usam o mesmo macacão, as mesmas botas e o mesmo boné. Montem a ficha de cada um e me tragam um nome."
 "BRIEF_ZOO_C","Y cuidado con el loro de la directora: repite todo lo que oye.","And watch out for the director's parrot: it repeats everything it hears.","E cuidado com o papagaio da diretora: ele repete tudo o que ouve."
 "HINT_GO_ZOO","El zoológico ocupa toda una manzana, en la punta de la ciudad. Busca la entrada con el arco.","The zoo takes up a whole block, at the edge of the city. Look for the entrance with the arch.","O zoológico ocupa uma quadra inteira, na ponta da cidade. Procure a entrada com o arco."
@@ -10051,11 +10051,11 @@ CONFESS_owner_pawn_shop,"¡Está bien, fui yo! ¿Cuánto me dan por la confesió
 "HINT_ZOO_RUINED_blanket","La manta de Copito se mojó: ahora huele a perro mojado.","Copito's blanket got wet: now it smells of wet dog.","O cobertor do Copito molhou: agora cheira a cachorro molhado."
 "HINT_ZOO_RUINED_peck","El picotazo ya no se ve.","The peck can't be seen anymore.","A bicada já não dá para ver."
 "HINT_ZOO_RUINED_witness","Don Pico aprendió la palabra ""¡Flash!"" y no dice otra cosa.","Don Pico learned the word ""Flash!"" and says nothing else.","Don Pico aprendeu a palavra ""Flash!"" e não diz outra coisa."
-"PROMPT_EMPTY_GLASS","E: tocar el vidrio","E: touch the glass","E: tocar o vidro"
-"HINT_GLASS_TOUCHED","¡Lo tocaste! Dejaste tus huellas en el vidrio.","You touched it! Your prints are on the glass.","Você tocou! Deixou suas digitais no vidro."
-"HINT_GLASS_EMPTY","Un vidrio con marcas de picos de pingüino.","A pane with penguin beak marks.","Um vidro com marcas de bico de pinguim."
-"PRINTS_GLASS","¡Una huella en el vidrio! Es del culpable.","A fingerprint on the glass! It's the culprit's.","Uma digital no vidro! É do culpado."
-"PRINTS_GLASS_SMUDGED","Hay una huella en el vidrio, pero ya no se lee.","There's a print on the glass, but it can't be read anymore.","Tem uma digital no vidro, mas já não dá para ler."
+"PROMPT_EMPTY_PENGUIN_GLASS","E: tocar el vidrio","E: touch the glass","E: tocar o vidro"
+"HINT_PENGUIN_GLASS_TOUCHED","¡Lo tocaste! Dejaste tus huellas en el vidrio.","You touched it! Your prints are on the glass.","Você tocou! Deixou suas digitais no vidro."
+"HINT_PENGUIN_GLASS_EMPTY","Un vidrio con marcas de picos de pingüino.","A pane with penguin beak marks.","Um vidro com marcas de bico de pinguim."
+"PRINTS_PENGUIN_GLASS","¡Una huella en el vidrio! Es del culpable.","A fingerprint on the glass! It's the culprit's.","Uma digital no vidro! É do culpado."
+"PRINTS_PENGUIN_GLASS_SMUDGED","Hay una huella en el vidrio, pero ya no se lee.","There's a print on the glass, but it can't be read anymore.","Tem uma digital no vidro, mas já não dá para ler."
 "HINT_CLUE_EATEN_bite_zoo","Mmm, galletita de vainilla. Ya no queda nada.","Mmm, vanilla cookie. There's nothing left.","Hum, bolacha de baunilha. Não sobrou nada."
 "PROMPT_ZOO_BLANKET","E: oler la manta de Copito","E: smell Copito's blanket","E: cheirar o cobertor do Copito"
 "HINT_ZOO_BLANKET","La manta huele a pingüino... y a %s.","The blanket smells of penguin... and of %s.","O cobertor cheira a pinguim... e a %s."
@@ -10063,7 +10063,7 @@ CONFESS_owner_pawn_shop,"¡Está bien, fui yo! ¿Cuánto me dan por la confesió
 "HINT_ZOO_BLANKET_NOTHING","La manta huele a pingüino. Nada más.","The blanket smells of penguin. Nothing else.","O cobertor cheira a pinguim. Nada mais."
 "PROMPT_ZOO_PARROT_FEED","E: darle maní a Don Pico","E: give Don Pico some peanuts","E: dar amendoim ao Don Pico"
 "PARROT_SAW","¡HUELE A %s! ¡HUELE A %s! ¡SHHH, COPITO!","SMELLS OF %s! SMELLS OF %s! SHHH, COPITO!","CHEIRA A %s! CHEIRA A %s! SHHH, COPITO!"
-"PARROT_SAW_NOTHING","¡Rico maní! ¡Rico maní! ¡Crac!","Yummy peanuts! Yummy peanuts! Crack!","Que amendoim gostoso! Gostoso! Crac!"
+"ZOO_PARROT_SAW_NOTHING","¡Rico maní! ¡Rico maní! ¡Crac!","Yummy peanuts! Yummy peanuts! Crack!","Que amendoim gostoso! Gostoso! Crac!"
 "PARROT_FLASH","¡FLASH! ¡FLASH! ¡FLASH!","FLASH! FLASH! FLASH!","FLASH! FLASH! FLASH!"
 "HINT_ESCAPE_keeper","¡%s se subió a la camioneta del zoológico y se escapa! ¡Al patrullero, y cuidado con las cáscaras de banana!","%s jumped into the zoo's van and is getting away! To the patrol car, and watch out for banana peels!","%s entrou na caminhonete do zoológico e está fugindo! Para a viatura, e cuidado com as cascas de banana!"
 "CRIME_owner_keeper","¡Novatos! Ayer acusaron a un cuidador del Zoológico Municipal y está en la sala de interrogatorio. Dice que solo le dio de comer a Copito. Que confiese.","Rookies! Yesterday you accused a keeper from the Zoológico Municipal and they're in the interrogation room. They say they only fed Copito. Get a confession.","Novatos! Ontem acusaram um tratador do Zoológico Municipal e ele está na sala de interrogatório. Diz que só deu comida ao Copito. Façam-no confessar."

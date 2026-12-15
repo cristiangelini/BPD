@@ -40,7 +40,7 @@ func test_half_are_chases_and_the_crime_scene_the_traffic_control_the_infiltrati
 	# With the bank and the rally drawn before them, the raids are a few shifts in a hundred, so their share is counted
 	# over more seeds: each raid comes up about as often as the others (propuesta).
 	var raids := {}
-	for i in 3000:
+	for i in 9000:
 		var place := PlaceDraw.pick(i + 1, [], 1)
 		if place in PlaceDraw.ORDER:
 			raids[place] = raids.get(place, 0) + 1
@@ -58,7 +58,7 @@ func test_half_are_chases_and_the_crime_scene_the_traffic_control_the_infiltrati
 		"a prison case, about as often as a raid (propuesta)")
 	# With ten of them, 600 shifts are too few to see each one (propuesta).
 	var prisons := {}
-	for i in 3000:
+	for i in 9000:
 		var place := PlaceDraw.pick(i + 1, [], 1)
 		if PlaceDraw.PRISONS.has(place):
 			prisons[place] = prisons.get(place, 0) + 1
@@ -77,7 +77,7 @@ func test_half_are_chases_and_the_crime_scene_the_traffic_control_the_infiltrati
 	assert_gt(count.auction, 0, "and a tenth at the auction house")
 	# Nine protections are too many to see each one in 600 shifts too (propuesta).
 	var rallies := {}
-	for i in 3000:
+	for i in 9000:
 		var place := PlaceDraw.pick(i + 1, [], 1)
 		if PlaceDraw.RALLIES.has(place):
 			rallies[place] = rallies.get(place, 0) + 1
@@ -101,7 +101,7 @@ func test_every_story_of_each_place_still_comes_up() -> void:
 	var garage := {}
 	var print_shop := {}
 	var pawn := {}
-	for i in 900:
+	for i in 4000:
 		var case_seed := i + 1
 		match PlaceDraw.pick(case_seed, [], 1, false):
 			"bakery":

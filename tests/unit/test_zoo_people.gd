@@ -65,6 +65,6 @@ func test_they_talk() -> void:
 	zoo.director.use(null)
 	assert_eq(zoo.director.said(), "ZOO_DIRECTOR_LINE_1", "another line each time")
 	zoo.parrot.use(null)
-	assert_eq(zoo.parrot.said(), "PARROT_LINE_0")
-	for key in ["PROMPT_KEEPER_TALK", "PROMPT_ZOO_DIRECTOR", "PROMPT_ZOO_PARROT", "ZOO_DIRECTOR_LINE_4", "PARROT_LINE_3"]:
+	assert_eq(zoo.parrot.said(), "ZOO_PARROT_LINE_0")
+	for key in ["PROMPT_KEEPER_TALK", "PROMPT_ZOO_DIRECTOR", "PROMPT_ZOO_PARROT", "ZOO_DIRECTOR_LINE_4", "ZOO_PARROT_LINE_3"]:
 		assert_ne(tr(key), key, "%s is translated" % key)

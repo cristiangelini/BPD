@@ -67,7 +67,7 @@ func use(cop: Cop) -> void:
 	listeners[cop] = true
 	fed.emit(cop)
 	if clue_speech == "":
-		_say("PARROT_NOTHING", 5.0)
+		_say("PAWN_PARROT_NOTHING", 5.0)
 		return
 	_say(clue_speech, 8.0)
 	if not has_told:

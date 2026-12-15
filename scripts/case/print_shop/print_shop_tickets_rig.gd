@@ -1,4 +1,4 @@
-class_name FakeTicketsRig
+class_name PrintShopTicketsRig
 extends PrintShopRig
 
 ## The fake tickets (allanamiento-imprenta.md, "Las entradas truchas"): Don Renglón prints tickets for the sold-out
