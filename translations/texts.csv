@@ -9774,3 +9774,151 @@ HINT_ESCAPE_print_shop,"¡Don Renglón vio la prueba y se escapa en el auto! Tie
 CHASE_PRINT_SHOP_LINE_1,"¡No puedo parar, tengo un pedido urgente! ¡Urgentísimo!","I can't stop, I've got an urgent order! Super urgent!","Não posso parar, tenho um pedido urgente! Urgentíssimo!"
 CHASE_PRINT_SHOP_LINE_2,"¡Todo lo que imprimí es original! ¡Original de acá!","Everything I printed is original! Original from here!","Tudo o que eu imprimi é original! Original daqui!"
 CHASE_PRINT_SHOP_LINE_3,"¡Si me agarran, les imprimo la cara en una multa!","If you catch me, I'll print your faces on a fine!","Se me pegarem, eu imprimo a cara de vocês numa multa!"
+PLACE_PAWN_SHOP,Empeños La Última Oferta,The Last Offer Pawn Shop,Penhores A Última Oferta
+PAWN_MOTTO,¡Todo tiene precio!,Everything has a price!,Tudo tem preço!
+MENU_PAWN_SHOP,Casa de empeños (allanamiento) (prueba),Pawn shop (raid) (test),Casa de penhores (batida) (teste)
+HINT_TILL_KEY_PAWN,¡Una llave! Abre el depósito de Don Regateo.,A key! It opens Don Regateo's stock room.,Uma chave! Abre o depósito do Don Regateo.
+CASE_FAILED_LAWYER_PAWN,Don Regateo llamó a su abogado (que le cobró el doble). Caso perdido.,Don Regateo called his lawyer (who charged him double). Case lost.,Don Regateo ligou para o advogado (que cobrou o dobro). Caso perdido.
+PAWN_STOCK_SIGN,DEPÓSITO · Prohibido regatear,STOCK ROOM · No haggling,DEPÓSITO · Proibido pechinchar
+PAWN_CASE_BROKEN,"«¡Mi vitrina! ¡Eso se lo cobro, y con intereses!»","“My glass case! I'm charging you for that, with interest!”","“Minha vitrine! Isso eu cobro, e com juros!”"
+PAWN_ARMOR_FALLEN,"«¡La armadura! ¡Era del siglo pasado... o del otro!»","“The armor! It was from last century... or the one before!”","“A armadura! Era do século passado... ou do outro!”"
+LOC_by_pawn_stock_shelf,al pie de un estante del depósito,at the foot of a stock room shelf,ao pé de uma estante do depósito
+LOC_in_pawn_boxes,entre las cajas del depósito,among the stock room's boxes,entre as caixas do depósito
+LOC_behind_knight_armor,detrás de la armadura,behind the armor,atrás da armadura
+LOC_behind_pawn_counter,detrás del mostrador,behind the counter,atrás do balcão
+LOC_by_old_tv,al lado del televisor viejo,by the old TV,ao lado da televisão velha
+LOC_in_pawn_stock_corner,en un rincón del depósito,in a corner of the stock room,num canto do depósito
+LOC_in_pawn_safe,al pie de la caja fuerte grande,at the foot of the big safe,ao pé do cofre grande
+LOC_behind_stuffed_croc,al lado del cocodrilo embalsamado,by the stuffed crocodile,ao lado do crocodilo empalhado
+LOC_in_guitar_case,en el estuche de la guitarra,in the guitar case,no estojo do violão
+LOC_under_pawn_desk,debajo del escritorio de Don Regateo,under Don Regateo's desk,embaixo da escrivaninha do Don Regateo
+LOC_under_parrot_cage,debajo de la jaula del loro,under the parrot's cage,embaixo da gaiola do papagaio
+LOC_on_pawn_case,arriba de una vitrina,on top of a glass case,em cima de uma vitrine
+PROMPT_TALK_PAWN_CUSTOMER,"E: charlar","E: chat","E: conversar"
+PAWN_SOLD,"«¡Vendido! Un placer hacer negocios.»","“Sold! A pleasure doing business.”","“Vendido! Um prazer fazer negócios.”"
+PAWN_APPRAISED,"«Esto vale $%d, y te hago un favor.»","“This is worth $%d, and I'm doing you a favor.”","“Isto vale $%d, e estou te fazendo um favor.”"
+PAWN_HAGGLE_1,"«¿Solo 5 por la tostadora de mi tía?»","“Only 5 for my aunt's toaster?”","“Só 5 pela torradeira da minha tia?”"
+PAWN_HAGGLE_2,"«Este reloj era de mi abuelo... bueno, de un señor.»","“This watch was my grandpa's... well, some guy's.”","“Este relógio era do meu avô... bom, de um senhor.”"
+PAWN_HAGGLE_3,"«¡La dentadura casi no está usada!»","“The dentures are barely used!”","“A dentadura está quase sem uso!”"
+PAWN_HAGGLE_4,"«Le dejo la guitarra, pero no la toque.»","“I'll leave you the guitar, but don't play it.”","“Deixo o violão, mas não toque nele.”"
+PAWN_HAGGLE_5,"«¿Y si le agrego una galletita para el loro?»","“And if I throw in a cookie for the parrot?”","“E se eu der um biscoito pro papagaio?”"
+PAWN_CUSTOMER_TALK_1,"«Vine a recuperar mi bicicleta. La tiene él, con etiqueta.»","“I came to get my bike back. He has it, with a tag.”","“Vim recuperar minha bicicleta. Está com ele, com etiqueta.”"
+PAWN_CUSTOMER_TALK_2,"«Don Regateo le pone precio a todo, hasta al saludo.»","“Don Regateo puts a price on everything, even a hello.”","“Don Regateo põe preço em tudo, até no bom-dia.”"
+PAWN_CUSTOMER_TALK_3,"«No deje nada en el mostrador, que se lo compra.»","“Don't leave anything on the counter, he'll buy it.”","“Não deixe nada no balcão, que ele compra.”"
+PAWN_CUSTOMER_CRASH,"«¡Cuidado, que eso lo empeñé yo!»","“Careful, I pawned that!”","“Cuidado, isso eu que penhorei!”"
+PAWN_CUSTOMER_BLOCKED,"«¡Permiso, que estoy en la fila!»","“Excuse me, I'm in line!”","“Com licença, estou na fila!”"
+REGATEO_LINE_1,"¿Vende o compra, oficial? Mire que acá todo tiene precio.","Selling or buying, officer? Everything has a price here.","Vende ou compra, policial? Aqui tudo tem preço."
+REGATEO_LINE_2,"Ese uniforme, ¿cuánto quiere por él?","That uniform, how much do you want for it?","Esse uniforme, quanto quer por ele?"
+REGATEO_LINE_3,"No toque el cocodrilo. Bueno, tóquelo, pero lo paga.","Don't touch the crocodile. Well, touch it, but you pay for it.","Não toque no crocodilo. Bom, toque, mas pague."
+REGATEO_LINE_4,"Mi loro habla más que yo. Y cobra menos.","My parrot talks more than me. And charges less.","Meu papagaio fala mais que eu. E cobra menos."
+REGATEO_PRINTER,"¡A ver, a ver! Déjeme mirarlo con la lupa.","Let's see, let's see! Let me look at it with the loupe.","Vamos ver, vamos ver! Deixa eu olhar com a lupa."
+REGATEO_FIX_1,"Mmm... hay que ver, hay que ver...","Hmm... we'll see, we'll see...","Hmm... vamos ver, vamos ver..."
+REGATEO_FIX_2,"Tiene un rayón. Eso le baja el precio.","It has a scratch. That lowers the price.","Tem um arranhão. Isso baixa o preço."
+REGATEO_FIX_3,"¿Esto es de verdad? Parece de verdad. Casi.","Is this real? It looks real. Almost.","Isto é de verdade? Parece de verdade. Quase."
+REGATEO_FIX_DONE,"Listo. Le hago un precio especial.","Done. I'll give you a special price.","Pronto. Faço um preço especial."
+REGATEO_HURT,"¡Epa! ¡Los empujones se cobran aparte!","Whoa! Shoves cost extra!","Opa! Empurrões são cobrados à parte!"
+REGATEO_DOOR,"¡Mi depósito! ¡Esa puerta la pagan ustedes, con intereses!","My stock room! You're paying for that door, with interest!","Meu depósito! Essa porta vocês pagam, com juros!"
+REGATEO_SAW,"¡Eso tiene dueño, oficial! Bueno, lo tenía.","That has an owner, officer! Well, it had one.","Isso tem dono, policial! Bom, tinha."
+REGATEO_NOTHING,"Yo compro y vendo, oficial. Todo legal, todo con recibo.","I buy and sell, officer. All legal, all with a receipt.","Eu compro e vendo, policial. Tudo legal, tudo com recibo."
+REGATEO_OFFENDED,"No hablo más. Las preguntas también se cobran.","I'm done talking. Questions cost money too.","Não falo mais. Perguntas também são cobradas."
+REGATEO_LAWYER,"¡Llamo a mi abogado! ¡Me lo vendió un cliente, pero funciona!","I'm calling my lawyer! A customer sold him to me, but he works!","Vou ligar para o meu advogado! Um cliente me vendeu ele, mas funciona!"
+REGATEO_CAUGHT_ON,"¿Usted vino a vender o a mirar? A mí no me engaña.","Did you come to sell or to snoop? You can't fool me.","Você veio vender ou bisbilhotar? A mim não engana."
+REGATEO_CUSTOMER,"¡Me espantan a los clientes! ¡Así no hay negocio!","You're scaring off my customers! No business like this!","Vocês espantam meus clientes! Assim não tem negócio!"
+REGATEO_TAKEN,"¡Eso no está pago! ¡Ladrones! ¡Y encima policías!","That's not paid for! Thieves! And cops, no less!","Isso não está pago! Ladrões! E ainda por cima policiais!"
+REGATEO_CASE,"¡Mi vitrina! ¡Eso se lo cobro, y con intereses!","My glass case! I'm charging you for that, with interest!","Minha vitrine! Isso eu cobro, e com juros!"
+REGATEO_ARMOR,"¡La armadura! ¡Tenía comprador!","The armor! I had a buyer!","A armadura! Eu tinha comprador!"
+PROMPT_PAWN_COOKIE,"E: sacar una galletita","E: take a cookie","E: pegar um biscoito"
+HINT_PAWN_COOKIE,"Una galletita para el loro. Dicen que con hambre no habla.","A cookie for the parrot. They say he won't talk hungry.","Um biscoito para o papagaio. Dizem que com fome ele não fala."
+PROMPT_PAWN_PARROT,"E: hablarle al loro","E: talk to the parrot","E: falar com o papagaio"
+PROMPT_PAWN_PARROT_FEED,"E: darle la galletita al loro","E: give the parrot the cookie","E: dar o biscoito ao papagaio"
+PARROT_WANTS_COOKIE,"«¡Rrrr! ¡Galletita! ¡Galletita!»","“Rrrk! Cookie! Cookie!”","“Rrrr! Biscoito! Biscoito!”"
+PARROT_NOTHING,"«¡Rrrr! ¡Todo tiene precio! ¡Rrrr!»","“Rrrk! Everything has a price! Rrrk!”","“Rrrr! Tudo tem preço! Rrrr!”"
+PARROT_SQUAWK_1,"«¡Vendido! ¡Rrrr!»","“Sold! Rrrk!”","“Vendido! Rrrr!”"
+PARROT_SQUAWK_2,"«¡Le hago un favor! ¡Rrrr!»","“I'm doing you a favor! Rrrk!”","“Estou te fazendo um favor! Rrrr!”"
+PARROT_SQUAWK_3,"«¡Con intereses! ¡Con intereses!»","“With interest! With interest!”","“Com juros! Com juros!”"
+SUSPECT_train_watches,Los relojes del tren,The train's watches,Os relógios do trem
+SUSPECT_fake_trophy,El trofeo falso,The fake trophy,O troféu falso
+SUSPECT_walking_armor,La armadura que camina,The walking armor,A armadura que anda
+SUSPECT_gold_dentures,Las dentaduras de oro,The gold dentures,As dentaduras de ouro
+SUSPECT_singer_guitar,La guitarra del cantante,The singer's guitar,O violão do cantor
+SUSPECT_croc_smuggler,El cocodrilo contrabandista,The smuggler crocodile,O crocodilo contrabandista
+CLUE_SUSPECT_train_watches,"Un recorte del diario: «Robo en el tren de las 3:15: se llevaron todos los relojes de los pasajeros».","A newspaper clipping: “Robbery on the 3:15 train: every passenger's watch was taken.”","Um recorte de jornal: “Roubo no trem das 3:15: levaram todos os relógios dos passageiros.”"
+CLUE_SUSPECT_fake_trophy,"Un tarro de pintura dorada casi vacío y un pincel: «Que brille como de oro».","An almost empty can of gold paint and a brush: “Make it shine like gold.”","Uma lata de tinta dourada quase vazia e um pincel: “Que brilhe como ouro.”"
+CLUE_SUSPECT_walking_armor,"Una aceitera y una nota: «Aceitar las rodillas de la armadura antes de salir».","An oil can and a note: “Oil the armor's knees before going out.”","Uma almotolia e um bilhete: “Lubrificar os joelhos da armadura antes de sair.”"
+CLUE_SUSPECT_gold_dentures,"Un turno del dentista: «Sonría: su dentadura de oro está en buenas manos».","A dentist's appointment card: “Smile: your gold dentures are in good hands.”","Um cartão do dentista: “Sorria: sua dentadura de ouro está em boas mãos.”"
+CLUE_SUSPECT_singer_guitar,"Un afiche del cantante con una nota: «Recompensa por mi guitarra. No pregunto nada».","A poster of the singer with a note: “Reward for my guitar. No questions asked.”","Um cartaz do cantor com um bilhete: “Recompensa pelo meu violão. Sem perguntas.”"
+CLUE_SUSPECT_croc_smuggler,"Un recibo de un barco: «Un cocodrilo embalsamado. Pesa demasiado. No abrir».","A ship's receipt: “One stuffed crocodile. Weighs too much. Do not open.”","Um recibo de navio: “Um crocodilo empalhado. Pesa demais. Não abrir.”"
+BRIEF_PAWN_TIP_B,"Llegó una denuncia anónima: en Empeños La Última Oferta se vende cosa robada. Don Regateo dice que todo lo compró «de buena fe».","We got an anonymous tip: Empeños La Última Oferta sells stolen goods. Don Regateo says he bought everything “in good faith.”","Chegou uma denúncia anônima: a Empeños La Última Oferta vende coisa roubada. Don Regateo diz que comprou tudo “de boa-fé”."
+BRIEF_PAWN_TIP_D,"La tienda está abierta y Don Regateo atiende desde el mostrador. Ojo: lo que dejen en el mostrador, él lo compra. Hasta la evidencia.","The shop is open and Don Regateo works the counter. Careful: whatever you leave on the counter, he buys. Even the evidence.","A loja está aberta e Don Regateo atende no balcão. Cuidado: o que vocês deixarem no balcão, ele compra. Até a evidência."
+BRIEF_PAWN_TIP_E,"Y no rompan nada: cada vitrina rota se la descuento del sueldo. Lo que compren también. Con Q ven la planilla de lo que tienen que hacer.","And don't break anything: every broken glass case comes out of your pay. So does whatever you buy. Press Q to see your checklist.","E não quebrem nada: cada vitrine quebrada sai do salário de vocês. O que comprarem também. Com Q vocês veem a lista do que têm que fazer."
+BRIEF_TRAIN_WATCHES_B,"Los relojes de la vitrina son los del robo del tren: todos se pararon a la hora del robo.","The watches in the glass case are the ones from the train robbery: all of them stopped at the time of the robbery.","Os relógios da vitrine são os do roubo do trem: todos pararam na hora do roubo."
+BRIEF_TRAIN_WATCHES_C,"Don Regateo los compró por nada y escondió la valija con el resto. Es pesada: busquen bien.","Don Regateo bought them for nothing and hid the suitcase with the rest. It's heavy: look carefully.","Don Regateo comprou por nada e escondeu a mala com o resto. É pesada: procurem bem."
+BRIEF_TRAIN_WATCHES_D,"Tráiganme la valija, y si pueden la lista de pasajeros y el boleto del tren. Y no la dejen en el mostrador.","Bring me the suitcase, and if you can the passenger list and the train ticket. And don't leave it on the counter.","Tragam a mala, e se puderem a lista de passageiros e a passagem do trem. E não a deixem no balcão."
+OBJ_FIND_TRAIN_WATCHES,Encontrar la valija de los relojes del tren,Find the suitcase of the train's watches,Achar a mala dos relógios do trem
+OBJ_EXTRA_PASSENGER_LIST,La lista de pasajeros,The passenger list,A lista de passageiros
+OBJ_EXTRA_TRAIN_TICKET,El boleto del tren,The train ticket,A passagem do trem
+OBJ_ENTER_PAWN,Entrar a la casa de empeños (está abierta),Get into the pawn shop (it's open),Entrar na casa de penhores (está aberta)
+OBJ_GUESS_PAWN,"Averiguar qué pasa en la casa de empeños (con Q abierta, mantén 1, 2 o 3)","Find out what is going on in the pawn shop (with Q open, hold 1, 2 or 3)","Descobrir o que acontece na casa de penhores (com Q aberta, segure 1, 2 ou 3)"
+OBJ_BROKEN_PAWN,Vitrinas rotas y compras: %d (multa: %d),Broken cases and purchases: %d (fine: %d),Vitrines quebradas e compras: %d (multa: %d)
+OBJ_COMPLAINT_PAWN,Denuncia de Don Regateo: %d%%,Don Regateo's complaint: %d%%,Denúncia do Don Regateo: %d%%
+REGATEO_SLIP,"«Eso no lo tengo… y si lo tuviera, estaría %s. Pero no lo tengo».","“I don't have that… and if I did, it'd be %s. But I don't.”","“Isso eu não tenho… e se tivesse, estaria %s. Mas não tenho.”"
+CLUE_CHICHARRA,Chicharra vio a Don Regateo esconder algo %s,Chicharra saw Don Regateo hide something %s,O Chicharra viu o Don Regateo esconder algo %s
+CHICHARRA_CLUE_train_watches,"«¡Tic, tac! ¡Rrrr! ¡La valija %s! ¡Rrrr!»","“Tick, tock! Rrrr! The suitcase %s! Rrrr!”","“Tique, taque! Rrrr! A mala %s! Rrrr!”"
+PROMPT_PAWN_WATCHES,Mirar los relojes,Look at the watches,Olhar os relógios
+CLUE_TRAIN_WATCHES,"Todos los relojes de la vitrina marcan la misma hora: las %s. Como el tren del robo.","Every watch in the glass case shows the same time: %s. Like the robbed train.","Todos os relógios da vitrine marcam a mesma hora: %s. Como o trem do roubo."
+PAWN_WATCHES_RING,¡RIIIING! (todos los relojes a la vez),RIIIING! (every watch at once),TRIIIIM! (todos os relógios ao mesmo tempo)
+PAWN_WATCHES_SIGN,Relojes de calidad. ¡Recién llegados!,Quality watches. Just in!,Relógios de qualidade. Recém-chegados!
+BRIEF_FAKE_TROPHY_B,"El trofeo de oro del club de golf desapareció, y al ganador le dieron uno de plástico pintado.","The golf club's gold trophy disappeared, and the winner got one of painted plastic.","O troféu de ouro do clube de golfe sumiu, e o vencedor ganhou um de plástico pintado."
+BRIEF_FAKE_TROPHY_C,"Don Regateo cambió el de verdad por la copia y lo escondió en la tienda. Pesa como 12 kilos.","Don Regateo swapped the real one for the copy and hid it in the shop. It weighs about 12 kilos.","Don Regateo trocou o verdadeiro pela cópia e escondeu na loja. Pesa uns 12 quilos."
+BRIEF_FAKE_TROPHY_D,"Tráiganme el trofeo de oro, y si pueden la copia y el recibo del pintor.","Bring me the gold trophy, and if you can the copy and the painter's receipt.","Tragam o troféu de ouro, e se puderem a cópia e o recibo do pintor."
+OBJ_FIND_FAKE_TROPHY,Encontrar el trofeo de oro del club de golf,Find the golf club's gold trophy,Achar o troféu de ouro do clube de golfe
+OBJ_EXTRA_PAINTER_RECEIPT,El recibo del pintor,The painter's receipt,O recibo do pintor
+OBJ_EXTRA_PLASTIC_TROPHY,El trofeo de plástico,The plastic trophy,O troféu de plástico
+PAWN_RUMOR_FAKE_TROPHY,"«En el club de golf ganó mi cuñado y le dieron un trofeo raro, liviano como una pluma».","“My brother-in-law won at the golf club and they gave him an odd trophy, light as a feather.”","“Meu cunhado ganhou no clube de golfe e deram a ele um troféu estranho, leve como uma pena.”"
+PAWN_TROPHY_FALLS,¡Pof! (el trofeo se cayó con un soplido),Poof! (the trophy fell with a breath),Puf! (o troféu caiu com um sopro)
+CLUE_FAKE_TROPHY,"El trofeo de oro del estante se cayó con un soplido: es de plástico pintado.","The gold trophy on the shelf fell with a breath: it's painted plastic.","O troféu de ouro da estante caiu com um sopro: é de plástico pintado."
+CHICHARRA_CLUE_fake_trophy,"«¡Hoyo en uno! ¡Rrrr! ¡El trofeo %s! ¡Rrrr!»","“Hole in one! Rrrr! The trophy %s! Rrrr!”","“Buraco em uma! Rrrr! O troféu %s! Rrrr!”"
+BRIEF_WALKING_ARMOR_B,"Alguien vestido de caballero entra a las casas de noche y se lleva todo. Los vecinos oyen «clanc, clanc».","Someone dressed as a knight gets into houses at night and takes everything. The neighbors hear “clank, clank.”","Alguém vestido de cavaleiro entra nas casas à noite e leva tudo. Os vizinhos ouvem “clanc, clanc”."
+BRIEF_WALKING_ARMOR_C,"El disfraz de armadura está escondido en la tienda, con el botín adentro. Pesa como 15 kilos.","The armor costume is hidden in the shop, with the loot inside. It weighs about 15 kilos.","A fantasia de armadura está escondida na loja, com o roubo dentro. Pesa uns 15 quilos."
+BRIEF_WALKING_ARMOR_D,"Tráiganme el disfraz, y si pueden el trapo con aceite y el mapa de las casas robadas.","Bring me the costume, and if you can the oily rag and the map of the robbed houses.","Tragam a fantasia, e se puderem o pano com óleo e o mapa das casas roubadas."
+OBJ_FIND_WALKING_ARMOR,Encontrar el disfraz de armadura con el botín,Find the armor costume with the loot,Achar a fantasia de armadura com o roubo
+OBJ_EXTRA_OIL_RAG,El trapo con aceite,The oily rag,O pano com óleo
+OBJ_EXTRA_ROBBED_MAP,El mapa de las casas robadas,The map of the robbed houses,O mapa das casas roubadas
+PROMPT_PAWN_ARMOR,Mirar la armadura,Look at the armor,Olhar a armadura
+CLUE_WALKING_ARMOR,"La armadura rechina, huele a aceite y tiene barro en los pies: alguien camina con ella.","The armor creaks, smells of oil and has mud on its feet: someone walks around in it.","A armadura range, cheira a óleo e tem barro nos pés: alguém anda com ela."
+CHICHARRA_CLUE_walking_armor,"«¡Clanc, clanc! ¡Rrrr! ¡El disfraz %s! ¡Rrrr!»","“Clank, clank! Rrrr! The costume %s! Rrrr!”","“Clanc, clanc! Rrrr! A fantasia %s! Rrrr!”"
+BRIEF_GOLD_DENTURES_B,"Al dentista de la cuadra le robaron una caja de dentaduras de oro. Desde entonces, en el barrio todos sonríen menos.","The dentist down the block had a box of gold dentures stolen. Since then, nobody in the neighborhood smiles as much.","Roubaram uma caixa de dentaduras de ouro do dentista do quarteirão. Desde então, no bairro todos sorriem menos."
+BRIEF_GOLD_DENTURES_C,"Don Regateo las compró y escondió la caja en la tienda. Pesa como 8 kilos.","Don Regateo bought them and hid the box in the shop. It weighs about 8 kilos.","Don Regateo comprou e escondeu a caixa na loja. Pesa uns 8 quilos."
+BRIEF_GOLD_DENTURES_D,"Tráiganme la caja, y si pueden la pinza del dentista y la lista de pacientes.","Bring me the box, and if you can the dentist's pliers and the patient list.","Tragam a caixa, e se puderem o alicate do dentista e a lista de pacientes."
+OBJ_FIND_GOLD_DENTURES,Encontrar la caja de dentaduras de oro,Find the box of gold dentures,Achar a caixa de dentaduras de ouro
+OBJ_EXTRA_DENTIST_PLIERS,La pinza del dentista,The dentist's pliers,O alicate do dentista
+OBJ_EXTRA_PATIENT_LIST,La lista de pacientes,The patient list,A lista de pacientes
+PAWN_RUMOR_GOLD_DENTURES,"«Vine a empeñar la dentadura del abuelo y Don Regateo me dio 50. ¡50 por una dentadura!».","“I came to pawn grandpa's dentures and Don Regateo gave me 50. 50 for dentures!”","“Vim penhorar a dentadura do vovô e o Don Regateo me deu 50. 50 por uma dentadura!”"
+CLUE_GOLD_DENTURES,"Chicharra sonríe con un diente de oro. Los loros no tienen dientes.","Chicharra smiles with a gold tooth. Parrots don't have teeth.","O Chicharra sorri com um dente de ouro. Papagaios não têm dentes."
+CHICHARRA_CLUE_gold_dentures,"«¡Abra la boca! ¡Rrrr! ¡Los dientes %s! ¡Rrrr!»","“Open wide! Rrrr! The teeth %s! Rrrr!”","“Abra a boca! Rrrr! Os dentes %s! Rrrr!”"
+BRIEF_SINGER_GUITAR_B,"Al cantante más famoso de la ciudad le robaron su guitarra de la suerte, la roja con la estrella.","The city's most famous singer had his lucky guitar stolen, the red one with the star.","Roubaram o violão da sorte do cantor mais famoso da cidade, o vermelho com a estrela."
+BRIEF_SINGER_GUITAR_C,"Don Regateo la compró sin preguntar y la escondió en la tienda, con lo que venía en el estuche.","Don Regateo bought it without asking and hid it in the shop, with what came in the case.","Don Regateo comprou sem perguntar e escondeu na loja, com o que vinha no estojo."
+BRIEF_SINGER_GUITAR_D,"Tráiganme la guitarra, y si pueden la foto firmada y el contrato de la gira.","Bring me the guitar, and if you can the signed photo and the tour contract.","Tragam o violão, e se puderem a foto autografada e o contrato da turnê."
+OBJ_FIND_SINGER_GUITAR,Encontrar la guitarra robada del cantante,Find the singer's stolen guitar,Achar o violão roubado do cantor
+OBJ_EXTRA_SIGNED_PHOTO,La foto firmada,The signed photo,A foto autografada
+OBJ_EXTRA_TOUR_CONTRACT,El contrato de la gira,The tour contract,O contrato da turnê
+PROMPT_PAWN_GUITAR,Mirar la guitarra,Look at the guitar,Olhar o violão
+CLUE_SINGER_GUITAR,"Adentro de la guitarra hay un grabador: «¡Gracias, gracias! ¡Los quiero!». Es la voz del cantante.","There's a recorder inside the guitar: “Thank you, thank you! I love you all!” It's the singer's voice.","Dentro do violão tem um gravador: “Obrigado, obrigado! Amo vocês!”. É a voz do cantor."
+PAWN_GUITAR_PLAYS,"¡Tlan, tlan! «¡Gracias, gracias! ¡Los quiero!»","Strum, strum! “Thank you, thank you! I love you all!”","Tlan, tlan! “Obrigado, obrigado! Amo vocês!”"
+PAWN_RADIO_NEWS,"(la radio) «…y al cantante le robaron su guitarra de la suerte. Ofrece recompensa».","(the radio) “…and the singer's lucky guitar was stolen. He offers a reward.”","(o rádio) “…e roubaram o violão da sorte do cantor. Ele oferece recompensa.”"
+CLUE_RADIO_NEWS,La radio de la tienda dice que al cantante le robaron su guitarra de la suerte.,The shop's radio says the singer's lucky guitar was stolen.,O rádio da loja diz que roubaram o violão da sorte do cantor.
+CHICHARRA_CLUE_singer_guitar,"«¡Los quiero! ¡Rrrr! ¡La guitarra %s! ¡Rrrr!»","“I love you all! Rrrr! The guitar %s! Rrrr!”","“Amo vocês! Rrrr! O violão %s! Rrrr!”"
+BRIEF_CROC_SMUGGLER_B,"En el puerto buscan joyas de contrabando que llegaron en barco, escondidas en algo grande y verde.","At the port they're looking for smuggled jewels that came by ship, hidden in something big and green.","No porto procuram joias contrabandeadas que chegaram de navio, escondidas em algo grande e verde."
+BRIEF_CROC_SMUGGLER_C,"Las joyas están adentro del cocodrilo embalsamado de la tienda. Pesa como 14 kilos y no se vende.","The jewels are inside the shop's stuffed crocodile. It weighs about 14 kilos and it's not for sale.","As joias estão dentro do crocodilo empalhado da loja. Pesa uns 14 quilos e não está à venda."
+BRIEF_CROC_SMUGGLER_D,"Tráiganme el cocodrilo entero, y si pueden la etiqueta de la aduana y el recibo del barco.","Bring me the whole crocodile, and if you can the customs label and the ship's receipt.","Tragam o crocodilo inteiro, e se puderem a etiqueta da alfândega e o recibo do navio."
+OBJ_FIND_CROC_SMUGGLER,Llevarse el cocodrilo de las joyas,Take the crocodile with the jewels,Levar o crocodilo das joias
+OBJ_EXTRA_CUSTOMS_LABEL,La etiqueta de la aduana,The customs label,A etiqueta da alfândega
+OBJ_EXTRA_SHIP_RECEIPT,El recibo del barco,The ship's receipt,O recibo do navio
+PAWN_CROC_TAG,No se vende,Not for sale,Não está à venda
+PAWN_CROC_TINKLES,¡Tlin! ¡Tlin!,Tinkle! Tinkle!,Tlim! Tlim!
+CLUE_CROC_SMUGGLER,"El cocodrilo tintinea cuando se mueve: tiene algo adentro.","The crocodile tinkles when it moves: there's something inside.","O crocodilo tilinta quando se mexe: tem algo dentro."
+CLUE_CROC_PEARL,Al cocodrilo se le cayó una perla de la boca.,A pearl fell out of the crocodile's mouth.,Uma pérola caiu da boca do crocodilo.
+CHICHARRA_CLUE_croc_smuggler,"«¡Barco a la vista! ¡Rrrr! ¡Los papeles %s! ¡Rrrr!»","“Ship ahoy! Rrrr! The papers %s! Rrrr!”","“Navio à vista! Rrrr! Os papéis %s! Rrrr!”"
+HINT_ESCAPE_pawn_shop,¡Don Regateo vio la prueba y se escapa en el auto! Tienen un minuto para agarrarlo.,Don Regateo saw the evidence and is getting away in his car! You have one minute to catch him.,O Don Regateo viu a prova e está fugindo de carro! Vocês têm um minuto para pegá-lo.
+CRIME_owner_pawn_shop,"¡Novatos! Ayer se trajeron a Don Regateo, el dueño de la casa de empeños, y lo tenemos en la sala de interrogatorio. Algo escondió en la tienda que no encontraron.","Rookies! Yesterday you brought in Don Regateo, the pawn shop's owner, and he's in the interrogation room. He hid something in the shop you never found.","Novatos! Ontem vocês trouxeram o Don Regateo, o dono da casa de penhores, e ele está na sala de interrogatório. Ele escondeu algo na loja que vocês não acharam."
+CONFESS_owner_pawn_shop,"¡Está bien, fui yo! ¿Cuánto me dan por la confesión? ¿No? ¿Ni cinco?","Fine, it was me! How much will you give me for the confession? No? Not even five?","Tá bom, fui eu! Quanto vocês me dão pela confissão? Não? Nem cinco?"

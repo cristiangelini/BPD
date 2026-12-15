@@ -87,6 +87,7 @@ const SUSPECT_MODELS := {
 	"owner_furniture": "res://assets/models/npc_don_cajon.glb",
 	"owner_pizzeria": "res://assets/models/npc_muzza.glb",
 	"owner_cucho": "res://assets/models/npc_don_cucho.glb",
+	"owner_pawn_shop": "res://assets/models/npc_regateo.glb",
 	# The pastry contest's culprit (escena-del-crimen.md), accused at the board.
 	"owner_cook": "res://assets/models/npc_pastelero.glb",
 	# The circus's culprit (escena-circo.md), accused at the board.

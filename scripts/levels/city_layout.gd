@@ -107,6 +107,8 @@ const PLACES := [
 	{"id": "toy_store", "block": Vector2i(4, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 20), "color": Color(0.98, 0.86, 0.42), "sign": "PLACE_TOY_STORE"},
 	# The print shop "La Tinta Loca", a brick shed with its door open (allanamiento-imprenta.md).
 	{"id": "print_shop", "block": Vector2i(2, 5), "side": "n", "along": 0.0, "size": Vector3(28, 5, 18), "color": Color(0.72, 0.4, 0.3), "sign": "PLACE_PRINT_SHOP"},
+	# The pawn shop "Empeños La Última Oferta" (allanamiento-empenos.md), in the south-west corner.
+	{"id": "pawn_shop", "block": Vector2i(0, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 18), "color": Color(0.25, 0.42, 0.34), "sign": "PLACE_PAWN_SHOP"},
 ]
 
 ## The plaza fills its block.

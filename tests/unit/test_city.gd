@@ -24,6 +24,7 @@ const RAID_PLACES: Array[String] = [
 	"nursery",
 	"toy_store",
 	"print_shop",
+	"pawn_shop",
 ]
 
 

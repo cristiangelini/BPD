@@ -3,7 +3,7 @@ extends Node
 
 ## The raid's owner gets away (persecucion-final.md, decision 96): when he sees a cop pick up the main evidence close
 ## by, and he isn't cuffed or being walked, he runs off in what's his (the grandpa in his electric wheelchair, from his
-## door; Marta, Ramiro, Tobías, Fermín, Mirta, Bruno, el profe and Don Ofertón in the getaway car, parked in front of the patrol car) and the chase starts on the spot.
+## door; Marta, Ramiro, Tobías, Fermín, Mirta, Bruno, el profe, Don Ofertón and Don Regateo in the getaway car, parked in front of the patrol car) and the chase starts on the spot.
 ## Caught and in the patrol car, it counts as taking the owner (decision 93); got away, the raid can still be solved with
 ## the evidence, but there's no interrogation. It happens once a raid. Every number here is (propuesta).
 
@@ -20,13 +20,13 @@ const PLACES := {
 	"birthday": "party_hall", "cinema": "cinema", "supermarket": "supermarket", "farm": "farm", "radio": "radio",
 	"pizzeria": "pizzeria", "nursery": "nursery", "bowling": "bowling", "rink": "rink", "nieve": "ice_cream",
 	"karaoke": "karaoke", "carwash": "carwash", "dentist": "dentist", "costume_shop": "costume_shop",
-	"furniture": "furniture", "cucho": "toy_store", "print_shop": "print_shop"}
+	"furniture": "furniture", "cucho": "toy_store", "print_shop": "print_shop", "pawn_shop": "pawn_shop"}
 const VEHICLES := {
 	"grandpa": "wheelchair", "baker": "night", "groomer": "night", "hardware": "night", "factory": "night",
 	"insurance": "night", "cake_lab": "night", "gym": "night", "garage": "night", "fair": "night", "birthday": "night",
 	"cinema": "night", "supermarket": "night", "farm": "night", "radio": "night", "pizzeria": SuspectCar.PIZZA_SCOOTER, "nursery": "night",
 	"bowling": "night", "rink": "night", "nieve": "night", "karaoke": "night", "carwash": "night", "dentist": "night",
-	"costume_shop": "night", "furniture": "night", "cucho": "night", "print_shop": "night"}
+	"costume_shop": "night", "furniture": "night", "cucho": "night", "print_shop": "night", "pawn_shop": "night"}
 
 ## Who rides off instead of the vehicle's usual rider (Don Muzza on the pizza scooter, not Flambé).
 const RIDERS := {"pizzeria": preload("res://assets/models/npc_muzza.glb")}

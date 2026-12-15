@@ -87,7 +87,8 @@ static func is_npc(node: Node) -> bool:
 		or node is BowlPlayer or node is ShoeBoy \
 		or node is Lucho or node is IceVisitor \
 		or node is KaraokeSinger or node is SoundGuy \
-		or node is CostumeCustomer or node is CostumeNiece
+		or node is CostumeCustomer or node is CostumeNiece \
+		or node is PawnCustomer or node is PawnParrot
 
 
 func _ready() -> void:
