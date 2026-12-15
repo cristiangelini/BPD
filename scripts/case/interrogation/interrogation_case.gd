@@ -100,6 +100,8 @@ const SUSPECT_MODELS := {
 	"owner_member": "res://assets/models/npc_socio_club.glb",
 	# The wedding's culprit (escena-boda.md), accused at the board: Tito or a groomsman.
 	"owner_tuxedo": "res://assets/models/npc_tuxedo.glb",
+	# The zoo's culprit (escena-zoo.md), accused at the board.
+	"owner_keeper": "res://assets/models/npc_cuidador.glb",
 	# The hotel's culprit (escena-hotel.md), accused at the board.
 	"owner_guest": "res://assets/models/npc_huesped.glb",
 	# The Monedero mansion's culprit (escena-gato.md), accused at the board.

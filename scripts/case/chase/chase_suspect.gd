@@ -55,6 +55,8 @@ const MODELS := {
 	# The museum's culprit, out of the art van (escena-museo.md).
 	"guard": preload("res://assets/models/npc_guardia_museo.glb"),
 	"tuxedo": preload("res://assets/models/npc_tuxedo.glb"),
+	# The zoo's culprit, out of the zoo's van (escena-zoo.md).
+	"keeper": preload("res://assets/models/npc_cuidador.glb"),
 	# The hotel's culprit, out of the shuttle in bathrobe and towel (escena-hotel.md).
 	"guest": preload("res://assets/models/npc_huesped.glb"),
 	# The Monedero mansion's culprit, out of his aunt's limousine (escena-gato.md).

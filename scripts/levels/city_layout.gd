@@ -109,6 +109,8 @@ const PLACES := [
 	{"id": "print_shop", "block": Vector2i(2, 5), "side": "n", "along": 0.0, "size": Vector3(28, 5, 18), "color": Color(0.72, 0.4, 0.3), "sign": "PLACE_PRINT_SHOP"},
 	# The pawn shop "Empeños La Última Oferta" (allanamiento-empenos.md), in the south-west corner.
 	{"id": "pawn_shop", "block": Vector2i(0, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 18), "color": Color(0.25, 0.42, 0.34), "sign": "PLACE_PAWN_SHOP"},
+	# The zoo fills its block on the north edge row, like the airport: its case scene builds the fence and the enclosures.
+	{"id": "zoo", "block": Vector2i(7, -1), "side": "s", "along": 0.0, "size": Vector3(54, 1, 54), "color": Color(0.42, 0.68, 0.32), "sign": "PLACE_ZOO", "park": true},
 ]
 
 ## The plaza fills its block.
