@@ -103,6 +103,14 @@ const PLACES := [
 	{"id": "furniture", "block": Vector2i(8, 0), "side": "s", "along": 0.0, "size": Vector3(28, 8, 24), "color": Color(0.93, 0.86, 0.72), "sign": "PLACE_FURNITURE"},
 	# The plant nursery "La Maceta Feliz", an open lot behind a low wall (allanamiento-vivero.md).
 	{"id": "nursery", "block": Vector2i(7, 5), "side": "n", "along": 0.0, "size": Vector3(40, 3, 22), "color": Color(0.45, 0.7, 0.4), "sign": "PLACE_NURSERY"},
+	# The toy store "El Trompo Loco", its fenced yard at the back (allanamiento-jugueteria.md).
+	{"id": "toy_store", "block": Vector2i(4, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 20), "color": Color(0.98, 0.86, 0.42), "sign": "PLACE_TOY_STORE"},
+	# The print shop "La Tinta Loca", a brick shed with its door open (allanamiento-imprenta.md).
+	{"id": "print_shop", "block": Vector2i(2, 5), "side": "n", "along": 0.0, "size": Vector3(28, 5, 18), "color": Color(0.72, 0.4, 0.3), "sign": "PLACE_PRINT_SHOP"},
+	# The pawn shop "Empeños La Última Oferta" (allanamiento-empenos.md), in the south-west corner.
+	{"id": "pawn_shop", "block": Vector2i(0, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 18), "color": Color(0.25, 0.42, 0.34), "sign": "PLACE_PAWN_SHOP"},
+	# The zoo fills its block on the north edge row, like the airport: its case scene builds the fence and the enclosures.
+	{"id": "zoo", "block": Vector2i(7, -1), "side": "s", "along": 0.0, "size": Vector3(54, 1, 54), "color": Color(0.42, 0.68, 0.32), "sign": "PLACE_ZOO", "park": true},
 ]
 
 ## The plaza fills its block.

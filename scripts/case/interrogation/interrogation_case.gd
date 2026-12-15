@@ -86,6 +86,8 @@ const SUSPECT_MODELS := {
 	"owner_costume_shop": "res://assets/models/npc_fantoche.glb",
 	"owner_furniture": "res://assets/models/npc_don_cajon.glb",
 	"owner_pizzeria": "res://assets/models/npc_muzza.glb",
+	"owner_cucho": "res://assets/models/npc_don_cucho.glb",
+	"owner_pawn_shop": "res://assets/models/npc_regateo.glb",
 	# The pastry contest's culprit (escena-del-crimen.md), accused at the board.
 	"owner_cook": "res://assets/models/npc_pastelero.glb",
 	# The circus's culprit (escena-circo.md), accused at the board.
@@ -98,6 +100,8 @@ const SUSPECT_MODELS := {
 	"owner_member": "res://assets/models/npc_socio_club.glb",
 	# The wedding's culprit (escena-boda.md), accused at the board: Tito or a groomsman.
 	"owner_tuxedo": "res://assets/models/npc_tuxedo.glb",
+	# The zoo's culprit (escena-zoo.md), accused at the board.
+	"owner_keeper": "res://assets/models/npc_cuidador.glb",
 	# The hotel's culprit (escena-hotel.md), accused at the board.
 	"owner_guest": "res://assets/models/npc_huesped.glb",
 	# The Monedero mansion's culprit (escena-gato.md), accused at the board.
@@ -142,6 +146,8 @@ const SUSPECT_MODELS := {
 	"owner_carwash": "res://assets/models/npc_don_chorro.glb",
 	# The nursery's owner, brought in from the raid (allanamiento-vivero.md).
 	"owner_nursery": "res://assets/models/npc_dona_hortensia.glb",
+	# The print shop's owner, brought in from the raid (allanamiento-imprenta.md).
+	"owner_print_shop": "res://assets/models/npc_don_renglon.glb",
 }
 ## The owner brought in from the last raid (decision 93): what slips out of him is what he let slip there with R (his
 ## custody's slips, OWNER_SLIP_<n> when there aren't enough), and the confession pays the salary and OWNER_SHARE of

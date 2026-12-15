@@ -31,6 +31,9 @@ const DENTIST_RAID_SCENE := "res://scenes/levels/dentist_raid.tscn"
 const COSTUME_SHOP_SCENE := "res://scenes/levels/costume_shop.tscn"
 const FURNITURE_SCENE := "res://scenes/levels/furniture_store.tscn"
 const NURSERY_SCENE := "res://scenes/levels/nursery.tscn"
+const TOY_STORE_SCENE := "res://scenes/levels/toy_store.tscn"
+const PRINT_SHOP_SCENE := "res://scenes/levels/print_shop.tscn"
+const PAWN_SHOP_SCENE := "res://scenes/levels/pawn_shop.tscn"
 const TEST_ROOM_SCENE := "res://scenes/levels/grey_room.tscn"
 const LOBBY_SCENE := "res://scenes/ui/lobby.tscn"
 
@@ -83,6 +86,9 @@ func _ready() -> void:
 	%CostumeShopButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(COSTUME_SHOP_SCENE))
 	%FurnitureButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(FURNITURE_SCENE))
 	%NurseryButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(NURSERY_SCENE))
+	%ToyStoreButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(TOY_STORE_SCENE))
+	%PrintShopButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(PRINT_SHOP_SCENE))
+	%PawnShopButton.pressed.connect(func() -> void: get_tree().change_scene_to_file(PAWN_SHOP_SCENE))
 	_test_room_button.pressed.connect(_on_test_room_pressed)
 	_quit_button.pressed.connect(_on_quit_pressed)
 	# --host / --join=<ip> (two windows on one PC) go straight to the room, once per run.

@@ -12,7 +12,9 @@ extends Grabbable
 ## "cat_mansion") the hair is loose on Duquesa's velvet armchair and the bite is in a fish-shaped cat biscuit. At the
 ## office (`look` "office") the bite is in a company cookie on the thief's saucer. At the station (`look` "station") the
 ## bite is in half a donut on the evidence room's floor and the "cup" is a mug of coffee on the empty shelf, drunk by a
-## cop who drinks it and washed by don Mopa (`wash`). Every number here is (propuesta).
+## cop who drinks it and washed by don Mopa (`wash`).
+## At the zoo (`look` "zoo") the hair is in a keeper's cap lost by Copito's floe, and the bite is in a cookie
+## from the ticket booth. Every number here is (propuesta).
 
 ## A coffee cup this close to the recipe wets it, in meters.
 const WET_REACH := 0.4
@@ -34,11 +36,11 @@ const MUG := Color(0.95, 0.93, 0.86)
 const COFFEE := Color(0.3, 0.18, 0.1)
 
 ## The looks whose hair is a loose one, not in food.
-const LOOSE_HAIR := ["museum", "hotel", "mansion", "cat_mansion", "library", "aquarium", "planetarium", "post_office"]
+const LOOSE_HAIR := ["museum", "hotel", "mansion", "cat_mansion", "library", "aquarium", "planetarium", "post_office", "zoo"]
 ## "hair", "bite", "recipe", "cup" (the station's) or "ticket" (the aquarium's).
 var kind := "hair"
-## "pastry", "circus", "museum", "hotel", "mansion", "cat_mansion", "office", "station", "library" or "aquarium": what
-## the clue looks like.
+## "pastry", "circus", "museum", "hotel", "mansion", "cat_mansion", "office", "station", "library", "aquarium" or
+## "zoo": what the clue looks like.
 var look := "pastry"
 var case: CrimeSceneCase
 ## The culprit's hair color, for the hair in the cream.
@@ -70,6 +72,8 @@ func _ready() -> void:
 		size = Vector3(0.1, 0.12, 0.1) if kind == "cup" else Vector3(0.14, 0.05, 0.14)
 	elif look == "library":
 		size = Vector3(0.1, 0.03, 0.1)
+	elif look == "zoo":
+		size = Vector3(0.1, 0.03, 0.1)
 	var shape := CollisionShape3D.new()
 	var box := BoxShape3D.new()
 	box.size = size
@@ -79,6 +83,15 @@ func _ready() -> void:
 	var builder := PlaceBuilder.new(self)
 	if _loose():
 		_circus_look()
+		if look == "zoo":
+			var cap := CylinderMesh.new()
+			cap.top_radius = 0.1
+			cap.bottom_radius = 0.11
+			cap.height = 0.06
+			builder.mesh(cap, Vector3(0.05, 0.03, 0), Color(0.18, 0.35, 0.17))
+		return
+	if look == "zoo":
+		_zoo_cookie()
 		return
 	if look == "hotel":
 		_bonbon(builder)
@@ -291,6 +304,18 @@ func _library_cookie() -> void:
 ## The circus's look: its loose hair and its fish. The other crime scenes' hair (LOOSE_HAIR) is loose too.
 func _loose() -> bool:
 	return look == "circus" or (look in LOOSE_HAIR and kind == "hair")
+## The zoo's cookie from the ticket booth, with a bite out of its edge.
+func _zoo_cookie() -> void:
+	_eaten_part = Node3D.new()
+	add_child(_eaten_part)
+	var cookie := CylinderMesh.new()
+	cookie.top_radius = 0.045
+	cookie.bottom_radius = 0.045
+	cookie.height = 0.015
+	PlaceBuilder.new(_eaten_part).mesh(cookie, Vector3(0, 0.008, 0), SPONGE)
+	PlaceBuilder.new(_eaten_part).mesh_box(Vector3(0.035, 0.008, 0), Vector3(0.025, 0.017, 0.03), WET)
+
+
 
 
 ## Food can be eaten (and the clue with it); the circus's loose hair can't.

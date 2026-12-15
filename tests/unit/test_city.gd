@@ -22,6 +22,9 @@ const RAID_PLACES: Array[String] = [
 	"costume_shop",
 	"furniture",
 	"nursery",
+	"toy_store",
+	"print_shop",
+	"pawn_shop",
 ]
 
 
@@ -66,7 +69,8 @@ func test_the_station_and_the_ten_raid_places_are_in_the_city() -> void:
 	assert_false(CityLayout.place("planetarium").is_empty(), "and the planetarium")
 	assert_false(CityLayout.place("post_office").is_empty(), "and the post office")
 	assert_false(CityLayout.place("theater").is_empty(), "and the theater")
-	assert_eq(CityLayout.PLACES.size(), RAID_PLACES.size() + 29)
+	assert_false(CityLayout.place("zoo").is_empty(), "and the zoo")
+	assert_eq(CityLayout.PLACES.size(), RAID_PLACES.size() + 30)
 
 
 func test_no_two_lots_overlap() -> void:

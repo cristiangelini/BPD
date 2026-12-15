@@ -50,6 +50,7 @@ const PLACES := {
 	"planetarium": "res://scenes/levels/planetarium.tscn",
 	"post_office": "res://scenes/levels/post_office.tscn",
 	"theater": "res://scenes/levels/theater.tscn",
+	"zoo": "res://scenes/levels/zoo.tscn",
 	"hotel_raid": "res://scenes/levels/hotel_raid.tscn",
 	"office": "res://scenes/levels/forms_office.tscn",
 	"transfer": "res://scenes/levels/prisoner_transfer.tscn",
@@ -71,6 +72,9 @@ const PLACES := {
 	"apartments": "res://scenes/levels/apartment_tower.tscn",
 	"karaoke": "res://scenes/levels/karaoke.tscn",
 	"costume_shop": "res://scenes/levels/costume_shop.tscn",
+	"toy_store": "res://scenes/levels/toy_store.tscn",
+	"pawn_shop": "res://scenes/levels/pawn_shop.tscn",
+	"print_shop": "res://scenes/levels/print_shop.tscn",
 	"prison_tunnel": "res://scenes/levels/prison_tunnel.tscn",
 	"prison_talent": "res://scenes/levels/prison_talent.tscn",
 	"prison_vip": "res://scenes/levels/prison_vip.tscn",
@@ -98,7 +102,8 @@ const PLACES := {
 	"nursery": "res://scenes/levels/nursery.tscn",
 }
 ## The raids, drawn by the seed.
-const ORDER := ["grandpa", "bakery", "groomer", "hardware", "doll_factory", "insurance", "cake_lab", "hotel_raid", "gym_raid", "apartments", "wrong_house", "garage", "fair", "birthday_raid", "cinema", "supermarket", "farm_raid", "radio", "bowling", "rink", "ice_cream", "karaoke", "carwash", "dentist_raid", "costume_shop", "furniture", "pizza_raid", "nursery"]
+const ORDER := ["grandpa", "bakery", "groomer", "hardware", "doll_factory", "insurance", "cake_lab", "hotel_raid", "gym_raid", "apartments", "wrong_house", "garage", "fair", "birthday_raid", "cinema", "supermarket", "farm_raid", "radio", "bowling", "rink", "ice_cream", "karaoke", "carwash", "dentist_raid", "costume_shop", "furniture", "pizza_raid", "nursery",
+	"print_shop", "pawn_shop"]
 ## One shift in this many is an interrogation (Cristian, 20/10): shifts 3, 6... of a campaign, or 1 in 3 by the seed
 ## without one.
 const INTERROGATION_EVERY := 3
@@ -111,7 +116,7 @@ const TRAFFIC_EVERY := 4
 ## The crime scenes, drawn by the seed in equal shares (propuesta): the pastry contest and each one with its own
 ## escena-*.md.
 const CRIME_SCENES := ["crime_scene", "circus", "museum", "hotel", "train", "cat_mansion", "mansion", "office", "wedding",
-	"station", "library", "aquarium", "planetarium", "post_office", "theater"]
+	"station", "library", "aquarium", "planetarium", "post_office", "theater", "zoo"]
 ## Of the rest, one in this many is an infiltration (propuesta: as often as each raid), at one of these by the seed.
 const INFILTRATION_EVERY := 4
 const INFILTRATIONS := ["club", "choir", "mime", "party", "gym", "school", "restaurant", "chess", "biker", "auction"]

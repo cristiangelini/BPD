@@ -44,6 +44,9 @@ const MODELS := {
 	"furniture": preload("res://assets/models/npc_don_cajon.glb"),
 	"pizzeria": preload("res://assets/models/npc_muzza.glb"),
 	"nursery": preload("res://assets/models/npc_dona_hortensia.glb"),
+	"cucho": preload("res://assets/models/npc_don_cucho.glb"),
+	"print_shop": preload("res://assets/models/npc_don_renglon.glb"),
+	"pawn_shop": preload("res://assets/models/npc_regateo.glb"),
 	"dangerous": preload("res://assets/models/npc_sospechoso.glb"),
 	# The pastry contest's culprit, off his bike (escena-del-crimen.md).
 	"cook": preload("res://assets/models/npc_pastelero.glb"),
@@ -52,6 +55,8 @@ const MODELS := {
 	# The museum's culprit, out of the art van (escena-museo.md).
 	"guard": preload("res://assets/models/npc_guardia_museo.glb"),
 	"tuxedo": preload("res://assets/models/npc_tuxedo.glb"),
+	# The zoo's culprit, out of the zoo's van (escena-zoo.md).
+	"keeper": preload("res://assets/models/npc_cuidador.glb"),
 	# The hotel's culprit, out of the shuttle in bathrobe and towel (escena-hotel.md).
 	"guest": preload("res://assets/models/npc_huesped.glb"),
 	# The Monedero mansion's culprit, out of his aunt's limousine (escena-gato.md).
