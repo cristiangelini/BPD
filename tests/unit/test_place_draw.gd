@@ -99,6 +99,7 @@ func test_every_story_of_each_place_still_comes_up() -> void:
 	var birthday := {}
 	var apartments := {}
 	var garage := {}
+	var print_shop := {}
 	for i in 900:
 		var case_seed := i + 1
 		match PlaceDraw.pick(case_seed, [], 1, false):
@@ -124,6 +125,8 @@ func test_every_story_of_each_place_still_comes_up() -> void:
 				apartments[ApartmentTower.pick_story(case_seed, [])] = true
 			"garage":
 				garage[Garage.pick_story(case_seed, PackedStringArray())] = true
+			"print_shop":
+				print_shop[PrintShop.pick_story(case_seed, [])] = true
 			_:
 				grandpa[GrandpaHouse.pick_story(case_seed, []).id] = true
 	assert_eq(bakery.size(), Bakery.STORIES.size())
@@ -138,6 +141,7 @@ func test_every_story_of_each_place_still_comes_up() -> void:
 	assert_eq(birthday.size(), BirthdayRaid.STORIES.size())
 	assert_eq(apartments.size(), ApartmentTower.STORIES.size())
 	assert_eq(garage.size(), Garage.STORIES.size())
+	assert_eq(print_shop.size(), PrintShop.STORIES.size())
 
 
 func test_new_seeds_are_odd_and_even() -> void:

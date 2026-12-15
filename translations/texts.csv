@@ -9636,3 +9636,141 @@ TOY_SOY_ORIGINAL,«Soy el original»,“I'm the original”,“Eu sou o original
 HINT_ESCAPE_cucho,¡Don Cucho vio la prueba y se escapa en el auto! Tienen un minuto para agarrarlo.,Don Cucho saw the evidence and is getting away in his car! You have one minute to catch him.,O Don Cucho viu a prova e está fugindo de carro! Vocês têm um minuto para pegá-lo.
 CRIME_owner_cucho,"¡Novatos! Ayer se trajeron a don Cucho, el dueño de la Juguetería El Trompo Loco, y lo tenemos en la sala de interrogatorio. Algo escondió en la juguetería que no encontraron.","Rookies! Yesterday you brought in don Cucho, the Trompo Loco toy store's owner, and he's in the interrogation room. He hid something in the store that you didn't find.","Novatos! Ontem vocês trouxeram o Don Cucho, o dono da Loja de Brinquedos El Trompo Loco, e ele está na sala de interrogatório. Ele escondeu algo na loja que vocês não acharam."
 CONFESS_owner_cucho,"¡Está bien! ¡Fui yo! Pero los chicos jugaban igual, eso nadie me lo quita.","Fine! It was me! But the kids played with them just the same, nobody can take that from me.","Tá bom! Fui eu! Mas as crianças brincavam do mesmo jeito, isso ninguém me tira."
+PLACE_PRINT_SHOP,Imprenta La Tinta Loca,La Tinta Loca Print Shop,Gráfica La Tinta Loca
+MENU_PRINT_SHOP,Imprenta (allanamiento) (prueba),Print shop (raid) (test),Gráfica (batida) (teste)
+HINT_TILL_KEY_PRINT_SHOP,¡Una llave! Abre la oficina de Don Renglón.,A key! It opens Don Renglón's office.,Uma chave! Abre o escritório do Seu Renglón.
+PRINT_SHOP_GLASS_BROKEN,"¡Mis invitaciones de casamiento! ¡Tenían letras doradas!","My wedding invitations! They had gold letters!","Meus convites de casamento! Tinham letras douradas!"
+PRINT_SHOP_JAR_BROKEN,"¡Ese frasco era de tinta importada de ningún lado!","That jar was ink imported from nowhere!","Esse frasco era de tinta importada de lugar nenhum!"
+CASE_FAILED_LAWYER_PRINT_SHOP,Don Renglón llamó al abogado de la imprenta. Caso perdido.,Don Renglón called the print shop's lawyer. Case lost.,Seu Renglón ligou para o advogado da gráfica. Caso perdido.
+LOC_under_press_rollers,debajo de los rodillos de la rotativa,under the press rollers,debaixo dos rolos da rotativa
+LOC_among_paper_rolls,entre las bobinas de papel,among the paper rolls,entre as bobinas de papel
+LOC_behind_reams,detrás de las resmas,behind the reams of paper,atrás das resmas
+LOC_in_empty_ink_barrel,en el tacho de tinta vacío,in the empty ink barrel,no barril de tinta vazio
+LOC_in_print_office,en la oficina de Don Renglón,in Don Renglón's office,no escritório do Seu Renglón
+LOC_under_binding_table,debajo de la mesa de encuadernar,under the binding table,debaixo da mesa de encadernação
+LOC_in_print_counter,adentro del mostrador de atención,inside the front counter,dentro do balcão de atendimento
+LOC_in_type_case_drawer,en un cajón del chibalete,in a drawer of the type case,numa gaveta do cavalete de tipos
+LOC_under_guillotine,debajo de la guillotina de papel,under the paper guillotine,debaixo da guilhotina de papel
+LOC_behind_invitations,detrás de la vidriera de invitaciones,behind the invitations display,atrás da vitrine de convites
+LOC_in_recycling_basket,en el canasto de papeles para reciclar,in the recycling basket,no cesto de papel para reciclar
+LOC_on_plates_cabinet,arriba del armario de las planchas,on top of the plates cabinet,em cima do armário das chapas
+PROMPT_PRESS_LEVER,E: tirar de la palanca de la rotativa,E: pull the press lever,E: puxar a alavanca da rotativa
+PRINT_SHOP_STAMP,LA TINTA LOCA,LA TINTA LOCA,LA TINTA LOCA
+PRINT_SHOP_BARREL_TIPPED,"¡Mi tinta! ¡Ese tacho era para todo el mes!","My ink! That barrel was for the whole month!","Minha tinta! Esse barril era para o mês inteiro!"
+RENGLON_LINE_1,"Mmm, un poquito más de amarillo.","Hmm, a little more yellow.","Hmm, um pouquinho mais de amarelo."
+RENGLON_LINE_2,"(mirando una hoja a contraluz) Perfecta. Bueno, casi.","(holding a sheet up to the light) Perfect. Well, almost.","(olhando uma folha contra a luz) Perfeita. Bom, quase."
+RENGLON_LINE_3,"Una coma fuera de lugar y se arruina todo el día.","One comma out of place and the whole day is ruined.","Uma vírgula fora do lugar e o dia inteiro vai por água abaixo."
+RENGLON_LINE_4,"¿Policías en mi imprenta? Firmen el libro de visitas. Con letra clara.","Cops in my print shop? Sign the guest book. Write clearly.","Policiais na minha gráfica? Assinem o livro de visitas. Com letra legível."
+RENGLON_PRINTER,"¿Un pedido urgente? ¡Ya voy! ¡Que nadie toque la rotativa!","An urgent order? Coming! Nobody touch the press!","Um pedido urgente? Já vou! Ninguém mexe na rotativa!"
+RENGLON_FIX_1,"A ver... ¿dónde está la eme mayúscula?","Let's see... where's the capital M?","Vamos ver... cadê o M maiúsculo?"
+RENGLON_FIX_2,"(de espaldas a todo) ...U, R, G, E... ¿urgente lleva una o dos ge?","(back to everything) ...U, R, G, E... does urgent have one G or two?","(de costas para tudo) ...U, R, G, E... urgente tem um G ou dois?"
+RENGLON_FIX_3,"¡Me quedé sin eñes! Lo pongo con ene y nadie se da cuenta.","I'm out of letter Ñ! I'll use an N and nobody will notice.","Acabaram os Ñ! Vou usar um N e ninguém vai perceber."
+RENGLON_FIX_DONE,"¡Pedido listo! Vuelvo a mi rotativa.","Order ready! Back to my press.","Pedido pronto! Volto para a minha rotativa."
+RENGLON_HURT,"¡Cuidado, que se me corren los anteojos!","Careful, my glasses are slipping!","Cuidado, meus óculos estão escorregando!"
+RENGLON_DOOR,"¡Mi oficina! ¡Ahí están mis planchas buenas!","My office! That's where my good plates are!","Meu escritório! É lá que estão minhas chapas boas!"
+RENGLON_SAW,"¡Lo estoy viendo, oficial! En alta resolución.","I can see you, officer! In high resolution.","Estou vendo você, policial! Em alta resolução."
+RENGLON_NOTHING,"Yo de eso no sé nada. Yo solo imprimo.","I know nothing about that. I just print.","Eu não sei nada disso. Eu só imprimo."
+RENGLON_OFFENDED,"¡Basta de preguntas! Me están arrugando el día.","Enough questions! You're crumpling my day.","Chega de perguntas! Vocês estão amassando o meu dia."
+RENGLON_LAWYER,"¡Llamo a mi abogado! ¡Que traiga todo por triplicado!","I'm calling my lawyer! Tell them to bring everything in triplicate!","Vou chamar meu advogado! Que traga tudo em três vias!"
+RENGLON_CAUGHT_ON,"¿Otro pedido urgente? ¡Si es mi propio número!","Another urgent order? That's my own number!","Outro pedido urgente? Mas é o meu próprio número!"
+RENGLON_FOOTPRINTS,"¡Me están llenando todo de huellas!","You're getting footprints all over the place!","Vocês estão enchendo tudo de pegadas!"
+RENGLON_BARREL,"¡Mi tinta! ¡Eso no sale ni con aguarrás!","My ink! That won't come off even with turpentine!","Minha tinta! Isso não sai nem com aguarrás!"
+PROMPT_PRINT_SHOP_FAX,"E: apretar ""enviar prueba"" en el fax","E: press ""send test"" on the fax","E: apertar ""enviar teste"" no fax"
+PROMPT_TIPITO,E: hablar con Tipito,E: talk to Tipito,E: falar com o Tipito
+TIPITO_ASK,"¿Me traes la %s? Se me cayó por ahí. Es de madera, grandota.","Can you bring me the %s? I dropped it somewhere. It's wooden, a big one.","Você me traz o %s? Caiu por aí. É de madeira, bem grande."
+TIPITO_WRONG,"Esa no, esa es la %s.","Not that one, that's the %s.","Esse não, esse é o %s."
+TIPITO_AGAIN,"¡Ya te conté todo! Ahora déjame ordenar.","I already told you everything! Now let me sort.","Já te contei tudo! Agora me deixa organizar."
+TIPITO_THANKS,"¡Gracias! Ahora sí está completo el abecedario.","Thanks! Now the alphabet is complete.","Obrigado! Agora o alfabeto está completo."
+TIPITO_NOTHING,"¡Gracias! Pero no vi nada raro. Solo letras, todo el día letras.","Thanks! But I didn't see anything weird. Just letters, letters all day.","Obrigado! Mas não vi nada estranho. Só letras, o dia inteiro letras."
+TIPITO_IDLE_1,"A, B, C... ¿y la que sigue? Siempre me falta una.","A, B, C... and the next one? I'm always missing one.","A, B, C... e a próxima? Sempre me falta uma."
+TIPITO_IDLE_2,"Don Renglón dice que un buen aprendiz no pierde letras. Yo pierdo una por día.","Don Renglón says a good apprentice never loses letters. I lose one a day.","O Seu Renglón diz que um bom aprendiz não perde letras. Eu perco uma por dia."
+TIPITO_IDLE_3,"Psst, oficial... si me trae lo que me falta, le cuento un secreto.","Psst, officer... bring me what I'm missing and I'll tell you a secret.","Psiu, policial... se me trouxer o que me falta, eu conto um segredo."
+BRIEF_PRINT_SHOP_TIP_B,"Llegó una denuncia anónima: en La Tinta Loca imprimen cosas que no se pueden imprimir.","We got an anonymous tip: at La Tinta Loca they print things that can't be printed.","Chegou uma denúncia anônima: na La Tinta Loca imprimem coisas que não se podem imprimir."
+BRIEF_PRINT_SHOP_TIP_D,"La puerta está abierta, pero la oficina de Don Renglón está cerrada con llave. Y ojo con la rotativa: se lleva todo lo que tiene encima.","The door is open, but Don Renglón's office is locked. And watch out for the press: it takes whatever is on it.","A porta está aberta, mas o escritório do Seu Renglón está trancado. E cuidado com a rotativa: ela leva tudo o que está em cima."
+BRIEF_PRINT_SHOP_TIP_E,"Y no rompan nada: los vidrios de la vidriera y los frascos de tinta se los descuento del sueldo. Con Q ven la planilla de lo que tienen que hacer.","And don't break anything: the display panes and the ink jars come out of your pay. Press Q to see the checklist of what you have to do.","E não quebrem nada: os vidros da vitrine e os frascos de tinta saem do salário de vocês. Com Q vocês veem a lista do que têm que fazer."
+BRIEF_FAKE_BILLS_B,"Don Renglón imprime billetes de mentira. Con su propia cara.","Don Renglón prints fake bills. With his own face on them.","O Seu Renglón imprime notas falsas. Com a própria cara."
+BRIEF_FAKE_BILLS_C,"Traigan la plancha de los billetes en el baúl del patrullero. Pesa: llévenla entre dos si hace falta.","Bring the bills' printing plate in the patrol car's trunk. It's heavy: carry it between two of you if you need to.","Tragam a chapa das notas no porta-malas da viatura. É pesada: levem em dois se precisar."
+BRIEF_FAKE_BILLS_D,"Si encuentran la lupa de billetes o el tarro de tinta verde, mejor: todo suma.","If you find the bill magnifier or the tin of green ink, even better: it all counts.","Se acharem a lupa de notas ou a lata de tinta verde, melhor: tudo conta."
+OBJ_FIND_BILLS_PLATE,Llevarse la plancha de los billetes de mentira,Take the fake bills' printing plate,Levar a chapa das notas falsas
+OBJ_EXTRA_BILL_LOUPE,Extra: la lupa de billetes,Extra: the bill magnifier,Extra: a lupa de notas
+OBJ_EXTRA_GREEN_INK,Extra: el tarro de tinta verde,Extra: the tin of green ink,Extra: a lata de tinta verde
+SUSPECT_fake_bills,Los billetes de mentira,The fake bills,As notas falsas
+SUSPECT_fake_tickets,Las entradas truchas,The fake tickets,Os ingressos falsos
+SUSPECT_fake_diplomas,Los diplomas falsos,The fake diplomas,Os diplomas falsos
+SUSPECT_stolen_book,El libro robado,The stolen book,O livro roubado
+SUSPECT_fake_stickers,Las figuritas truchas,The fake stickers,As figurinhas falsas
+SUSPECT_fake_fines,Las multas falsas,The fake fines,As multas falsas
+CLUE_SUSPECT_fake_bills,"Un pedido: «Papel con hilo de seguridad: 10 resmas. Tinta verde: toda la que haya».","An order: «Paper with a security thread: 10 reams. Green ink: all there is».","Um pedido: «Papel com fio de segurança: 10 resmas. Tinta verde: toda que tiver»."
+CLUE_SUSPECT_fake_tickets,"Un afiche a medio imprimir: «Recital de Los Desafinados. Entradas agotadas. ¿O no?».","A half-printed poster: «Los Desafinados live. Sold out. Or not?».","Um cartaz pela metade: «Show dos Desafinados. Ingressos esgotados. Ou não?»."
+CLUE_SUSPECT_fake_diplomas,"Una prueba de imprenta: «Diploma de Doctor en ______. Firma: cualquiera».","A printer's proof: «Diploma of Doctor of ______. Signed: anyone».","Uma prova de gráfica: «Diploma de Doutor em ______. Assinatura: qualquer uma»."
+CLUE_SUSPECT_stolen_book,"Una hoja escrita a máquina: «Capítulo 1. Era una noche oscura...» y una firma tachada.","A typewritten page: «Chapter 1. It was a dark night...» and a crossed-out signature.","Uma folha datilografada: «Capítulo 1. Era uma noite escura...» e uma assinatura riscada."
+CLUE_SUSPECT_fake_stickers,"Un sobre de figuritas abierto y una nota: «La difícil, la 77. Imprimir mil».","An open sticker pack and a note: «The rare one, number 77. Print a thousand».","Um pacote de figurinhas aberto e um bilhete: «A difícil, a 77. Imprimir mil»."
+CLUE_SUSPECT_fake_fines,"Un talonario en blanco que dice «Comisaría» con la letra de un chico.","A blank pad that says «Police station» in a kid's handwriting.","Um talão em branco que diz «Delegacia» com letra de criança."
+OBJ_ENTER_PRINT_SHOP,Entrar a la imprenta (la puerta está abierta),Get into the print shop (the door is open),Entrar na gráfica (a porta está aberta)
+OBJ_GUESS_PRINT_SHOP,"Averiguar qué pasa en la imprenta (con Q abierta, mantén 1, 2 o 3)","Find out what is going on at the print shop (with Q open, hold 1, 2 or 3)","Descobrir o que acontece na gráfica (com Q aberto, segure 1, 2 ou 3)"
+OBJ_BROKEN_PRINT_SHOP,Cosas rotas: %d (multa: %d),Broken things: %d (fines: %d),Coisas quebradas: %d (multa: %d)
+OBJ_COMPLAINT_PRINT_SHOP,Denuncia de Don Renglón: %d%%,Don Renglón's complaint: %d%%,Denúncia do Seu Renglón: %d%%
+RENGLON_SLIP,"«¡Yo no escondí nada %s!... Digo, ¡qué lindo tono de amarillo!»","“I didn't hide anything %s!... I mean, what a lovely shade of yellow!”","“Eu não escondi nada %s!... Quer dizer, que tom lindo de amarelo!”"
+CLUE_TIPITO,Tipito vio a Don Renglón esconder algo %s,Tipito saw Don Renglón hide something %s,O Tipito viu o Seu Renglón esconder algo %s
+TIPITO_CLUE_fake_bills,"¡Gracias! Vi a Don Renglón esconder algo %s. Y me pagó el sueldo con billetes que tienen su cara.","Thanks! I saw Don Renglón hide something %s. And he paid my wages with bills that have his face on them.","Obrigado! Vi o Seu Renglón esconder algo %s. E ele me pagou o salário com notas que têm a cara dele."
+CLUE_BAD_BILL,"En el canasto de reciclar hay un billete mal cortado. Tiene la cara de Don Renglón.","There's a badly cut bill in the recycling basket. It has Don Renglón's face on it.","No cesto de reciclagem tem uma nota mal cortada. Tem a cara do Seu Renglón."
+PRINT_SHOP_BAD_BILL,¡Un billete con su cara!,A bill with his face!,Uma nota com a cara dele!
+PRINT_SHOP_BILL_FACE,1000 RENGLONES,1000 RENGLONES,1000 RENGLONES
+CRIME_owner_print_shop,"¡Novatos! Ayer se trajeron a Don Renglón, el dueño de La Tinta Loca, y lo tenemos en la sala de interrogatorio. Algo escondió en la imprenta que no encontraron.","Rookies! Yesterday you brought in Don Renglón, the owner of La Tinta Loca, and we have him in the interrogation room. He hid something at the print shop that you didn't find.","Novatos! Ontem vocês trouxeram o Seu Renglón, o dono da La Tinta Loca, e ele está na sala de interrogatório. Ele escondeu algo na gráfica que vocês não acharam."
+CONFESS_owner_print_shop,"¡Está bien! ¡Fui yo! Pero reconozcan que el trabajo estaba impecable. Sin una sola errata.","Fine! It was me! But admit the work was flawless. Not a single typo.","Tá bom! Fui eu! Mas reconheçam que o trabalho estava impecável. Sem um único erro."
+BRIEF_FAKE_TICKETS_B,"Don Renglón imprime entradas truchas para el recital de Los Desafinados. Las entradas estaban agotadas... hasta ayer.","Don Renglón prints fake tickets for Los Desafinados' concert. It was sold out... until yesterday.","O Seu Renglón imprime ingressos falsos para o show dos Desafinados. Estavam esgotados... até ontem."
+BRIEF_FAKE_TICKETS_C,"Traigan la caja de entradas en el baúl del patrullero. Y no le den ninguna a los fans de la puerta.","Bring the box of tickets in the patrol car's trunk. And don't give any to the fans at the door.","Tragam a caixa de ingressos no porta-malas da viatura. E não deem nenhum para os fãs da porta."
+BRIEF_FAKE_TICKETS_D,"Si encuentran el afiche del recital o el sello de «VIP», mejor: todo suma.","If you find the concert poster or the «VIP» stamp, even better: it all counts.","Se acharem o cartaz do show ou o carimbo de «VIP», melhor: tudo conta."
+OBJ_FIND_TICKET_BOX,Llevarse la caja de entradas truchas,Take the box of fake tickets,Levar a caixa de ingressos falsos
+OBJ_EXTRA_CONCERT_POSTER,Extra: el afiche del recital,Extra: the concert poster,Extra: o cartaz do show
+OBJ_EXTRA_VIP_STAMP,Extra: el sello de «VIP»,Extra: the «VIP» stamp,Extra: o carimbo de «VIP»
+TIPITO_CLUE_fake_tickets,"¡Gracias! Vi a Don Renglón esconder algo %s. Y desde ayer hay una fila de fans en la puerta.","Thanks! I saw Don Renglón hide something %s. And since yesterday there's a line of fans at the door.","Obrigado! Vi o Seu Renglón esconder algo %s. E desde ontem tem uma fila de fãs na porta."
+CLUE_TICKET_SOLE,"Se te pegó una entrada del recital en la suela. Estaba tirada justo donde pisaste.","A concert ticket got stuck to your sole. It was lying right where you stepped.","Um ingresso do show grudou na sua sola. Estava jogado bem onde você pisou."
+HINT_TICKET_SOLE,¡Se te pegó algo en la suela! Una entrada del recital...,Something stuck to your sole! A concert ticket...,Algo grudou na sua sola! Um ingresso do show...
+PRINT_SHOP_FANS_SCREAM,¡¡Aaah!! ¿Hay entradas?,Aaah!! Any tickets?,Aaah!! Tem ingresso?
+BRIEF_FAKE_DIPLOMAS_B,"Don Renglón imprime diplomas falsos. «Doctor en Todo», firmados por una universidad que no existe.","Don Renglón prints fake diplomas. «Doctor of Everything», signed by a university that doesn't exist.","O Seu Renglón imprime diplomas falsos. «Doutor em Tudo», assinados por uma universidade que não existe."
+BRIEF_FAKE_DIPLOMAS_C,"Traigan el rollo de diplomas en el baúl del patrullero. Y no se lleven ninguno para ustedes.","Bring the roll of diplomas in the patrol car's trunk. And don't keep any for yourselves.","Tragam o rolo de diplomas no porta-malas da viatura. E não fiquem com nenhum para vocês."
+BRIEF_FAKE_DIPLOMAS_D,"Si encuentran el sello de la universidad o el birrete, mejor: todo suma.","If you find the university seal or the mortarboard, even better: it all counts.","Se acharem o selo da universidade ou o capelo, melhor: tudo conta."
+OBJ_FIND_DIPLOMA_ROLL,Llevarse el rollo de diplomas falsos,Take the roll of fake diplomas,Levar o rolo de diplomas falsos
+OBJ_EXTRA_UNIVERSITY_SEAL,Extra: el sello de la universidad,Extra: the university seal,Extra: o selo da universidade
+OBJ_EXTRA_MORTARBOARD,Extra: el birrete,Extra: the mortarboard,Extra: o capelo
+TIPITO_CLUE_fake_diplomas,"¡Gracias! Vi a Don Renglón esconder algo %s. Y ahora me dice «colega», porque los dos somos doctores.","Thanks! I saw Don Renglón hide something %s. And now he calls me «colleague», because we're both doctors.","Obrigado! Vi o Seu Renglón esconder algo %s. E agora ele me chama de «colega», porque nós dois somos doutores."
+CLUE_ASTRONAUT_DIPLOMA,"En la oficina cuelga un diploma: «Renglón, Doctor en Astronautas». La tinta todavía está fresca.","A diploma hangs in the office: «Renglón, Doctor of Astronauts». The ink is still wet.","No escritório tem um diploma pendurado: «Renglón, Doutor em Astronautas». A tinta ainda está fresca."
+PRINT_SHOP_ASTRONAUT,¿Doctor en Astronautas?,Doctor of Astronauts?,Doutor em Astronautas?
+PRINT_SHOP_OFFICE_DIPLOMA,DIPLOMA - Renglón - Doctor en Astronautas,DIPLOMA - Renglón - Doctor of Astronauts,DIPLOMA - Renglón - Doutor em Astronautas
+PRINT_SHOP_DIPLOMA_FOR,"Diploma de Doctor en Todo: %s","Doctor of Everything diploma: %s","Diploma de Doutor em Tudo: %s"
+BRIEF_STOLEN_BOOK_B,"Don Renglón le robó el manuscrito a la escritora Rosa Prosa y lo imprime con su nombre.","Don Renglón stole the writer Rosa Prosa's manuscript and prints it under his own name.","O Seu Renglón roubou o manuscrito da escritora Rosa Prosa e o imprime com o nome dele."
+BRIEF_STOLEN_BOOK_C,"Traigan el manuscrito en el baúl del patrullero. Es el único original: no le tiren tinta.","Bring the manuscript in the patrol car's trunk. It's the only original: don't spill ink on it.","Tragam o manuscrito no porta-malas da viatura. É o único original: não derramem tinta nele."
+BRIEF_STOLEN_BOOK_D,"Si encuentran la máquina de escribir de ella o la tapa con el nombre de él, mejor: todo suma.","If you find her typewriter or the cover with his name, even better: it all counts.","Se acharem a máquina de escrever dela ou a capa com o nome dele, melhor: tudo conta."
+OBJ_FIND_MANUSCRIPT,Llevarse el manuscrito robado,Take the stolen manuscript,Levar o manuscrito roubado
+OBJ_EXTRA_WRITER_TYPEWRITER,Extra: la máquina de escribir de Rosa Prosa,Extra: Rosa Prosa's typewriter,Extra: a máquina de escrever da Rosa Prosa
+OBJ_EXTRA_BOOK_COVER,Extra: la tapa con el nombre de él,Extra: the cover with his name,Extra: a capa com o nome dele
+TIPITO_CLUE_stolen_book,"¡Gracias! Vi a Don Renglón esconder algo %s. Me hizo leer el libro nuevo, y lo escribió una señora, se nota.","Thanks! I saw Don Renglón hide something %s. He made me read the new book, and a lady wrote it, you can tell.","Obrigado! Vi o Seu Renglón esconder algo %s. Ele me fez ler o livro novo, e foi uma senhora que escreveu, dá para ver."
+CLUE_BOOK_POSTER,"Los afiches del frente dicen «El nuevo libro de Don Renglón», pero la foto es de una señora de anteojos.","The posters out front say «Don Renglón's new book», but the photo is of a lady with glasses.","Os cartazes da frente dizem «O novo livro do Seu Renglón», mas a foto é de uma senhora de óculos."
+PRINT_SHOP_NOT_HIS_FACE,¿Ese es Don Renglón?,Is that Don Renglón?,Esse é o Seu Renglón?
+PRINT_SHOP_BOOK_POSTER,"¡El nuevo libro de Don Renglón! «Memorias de un renglón torcido»","Don Renglón's new book! «Memoirs of a Crooked Line»","O novo livro do Seu Renglón! «Memórias de uma linha torta»"
+BRIEF_FAKE_STICKERS_B,"Don Renglón imprime la figurita difícil del álbum, la del arquero, y la vende a precio de oro en la puerta de las escuelas.","Don Renglón prints the album's hard sticker, the goalkeeper, and sells it for a fortune outside the schools.","O Seu Renglón imprime a figurinha difícil do álbum, a do goleiro, e vende a preço de ouro na porta das escolas."
+BRIEF_FAKE_STICKERS_C,"Traigan la plancha de la figurita en el baúl del patrullero. Y no se pongan a cambiar repetidas.","Bring the sticker plate in the patrol car's trunk. And don't start swapping doubles.","Tragam a chapa da figurinha no porta-malas da viatura. E não fiquem trocando repetidas."
+BRIEF_FAKE_STICKERS_D,"Si encuentran el álbum lleno o un paquete de figuritas, mejor: todo suma.","If you find the full album or a pack of stickers, even better: it all counts.","Se acharem o álbum completo ou um pacotinho de figurinhas, melhor: tudo conta."
+OBJ_FIND_STICKER_PLATE,Llevarse la plancha de la figurita difícil,Take the hard sticker's plate,Levar a chapa da figurinha difícil
+OBJ_EXTRA_STICKER_ALBUM,Extra: el álbum lleno,Extra: the full album,Extra: o álbum completo
+OBJ_EXTRA_STICKER_PACK,Extra: el paquete de figuritas,Extra: the pack of stickers,Extra: o pacotinho de figurinhas
+TIPITO_CLUE_fake_stickers,"¡Gracias! Vi a Don Renglón esconder algo %s. Y me regaló el arquero... ¡tengo veinte!","Thanks! I saw Don Renglón hide something %s. And he gave me the goalkeeper... I've got twenty!","Obrigado! Vi o Seu Renglón esconder algo %s. E ele me deu o goleiro... tenho vinte!"
+CLUE_REPEATED_STICKERS,"El piso está lleno de figuritas tiradas, y son todas iguales: el arquero, la difícil.","The floor is covered in stickers, and they're all the same: the goalkeeper, the hard one.","O chão está cheio de figurinhas, e são todas iguais: o goleiro, a difícil."
+PRINT_SHOP_REPEATED,"¡Repetida, repetida, repetida!","Got it, got it, got it!","Repetida, repetida, repetida!"
+HINT_STICKER_FACE,¡Tienes una figurita pegada en la cara!,You've got a sticker stuck on your face!,Você tem uma figurinha grudada na cara!
+BRIEF_FAKE_FINES_B,"Don Renglón imprime multas con un sello falso de la comisaría y las cobra él mismo, puerta por puerta.","Don Renglón prints fines with a fake station stamp and collects them himself, door to door.","O Seu Renglón imprime multas com um carimbo falso da delegacia e cobra ele mesmo, de porta em porta."
+BRIEF_FAKE_FINES_C,"Traigan el sello falso en el baúl del patrullero. Ese sello es nuestro, aunque sea trucho.","Bring the fake stamp in the patrol car's trunk. That stamp is ours, even if it's a fake.","Tragam o carimbo falso no porta-malas da viatura. Esse carimbo é nosso, mesmo sendo falso."
+BRIEF_FAKE_FINES_D,"Si encuentran el talonario de multas o la gorra de policía de juguete, mejor: todo suma.","If you find the pad of fines or the toy police cap, even better: it all counts.","Se acharem o talão de multas ou o quepe de polícia de brinquedo, melhor: tudo conta."
+OBJ_FIND_FAKE_STATION_STAMP,Llevarse el sello falso de la comisaría,Take the fake station stamp,Levar o carimbo falso da delegacia
+OBJ_EXTRA_FINES_PAD,Extra: el talonario de multas,Extra: the pad of fines,Extra: o talão de multas
+OBJ_EXTRA_TOY_POLICE_CAP,Extra: la gorra de policía de juguete,Extra: the toy police cap,Extra: o quepe de polícia de brinquedo
+TIPITO_CLUE_fake_fines,"¡Gracias! Vi a Don Renglón esconder algo %s. Y a mí me puso una multa por llegar tarde.","Thanks! I saw Don Renglón hide something %s. And he gave me a fine for being late.","Obrigado! Vi o Seu Renglón esconder algo %s. E ele me deu uma multa por chegar atrasado."
+CLUE_WINDSHIELD_FINE,"El patrullero tiene una multa pegada en el vidrio, «por estacionar con cara de policía». El sello de la comisaría está torcido.","The patrol car has a fine stuck on the glass, «for parking with a cop's face». The station's stamp is crooked.","A viatura tem uma multa grudada no vidro, «por estacionar com cara de polícia». O carimbo da delegacia está torto."
+PRINT_SHOP_FINE_FAKE,¿Una multa... al patrullero?,A fine... on the patrol car?,Uma multa... na viatura?
+PRINT_SHOP_WINDSHIELD_FINE,"MULTA - Por estacionar con cara de policía","FINE - For parking with a cop's face","MULTA - Por estacionar com cara de polícia"
+PRINT_SHOP_FINE_FOR,"MULTA para %s","FINE for %s","MULTA para %s"
+HINT_ESCAPE_print_shop,"¡Don Renglón vio la prueba y se escapa en el auto! Tienen un minuto para agarrarlo.","Don Renglón saw the evidence and is getting away in his car! You have one minute to catch him.","O Seu Renglón viu a prova e está fugindo de carro! Vocês têm um minuto para pegá-lo."
+CHASE_PRINT_SHOP_LINE_1,"¡No puedo parar, tengo un pedido urgente! ¡Urgentísimo!","I can't stop, I've got an urgent order! Super urgent!","Não posso parar, tenho um pedido urgente! Urgentíssimo!"
+CHASE_PRINT_SHOP_LINE_2,"¡Todo lo que imprimí es original! ¡Original de acá!","Everything I printed is original! Original from here!","Tudo o que eu imprimi é original! Original daqui!"
+CHASE_PRINT_SHOP_LINE_3,"¡Si me agarran, les imprimo la cara en una multa!","If you catch me, I'll print your faces on a fine!","Se me pegarem, eu imprimo a cara de vocês numa multa!"
