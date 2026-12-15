@@ -20,13 +20,13 @@ const PLACES := {
 	"birthday": "party_hall", "cinema": "cinema", "supermarket": "supermarket", "farm": "farm", "radio": "radio",
 	"pizzeria": "pizzeria", "nursery": "nursery", "bowling": "bowling", "rink": "rink", "nieve": "ice_cream",
 	"karaoke": "karaoke", "carwash": "carwash", "dentist": "dentist", "costume_shop": "costume_shop",
-	"furniture": "furniture"}
+	"furniture": "furniture", "cucho": "toy_store"}
 const VEHICLES := {
 	"grandpa": "wheelchair", "baker": "night", "groomer": "night", "hardware": "night", "factory": "night",
 	"insurance": "night", "cake_lab": "night", "gym": "night", "garage": "night", "fair": "night", "birthday": "night",
 	"cinema": "night", "supermarket": "night", "farm": "night", "radio": "night", "pizzeria": SuspectCar.PIZZA_SCOOTER, "nursery": "night",
 	"bowling": "night", "rink": "night", "nieve": "night", "karaoke": "night", "carwash": "night", "dentist": "night",
-	"costume_shop": "night", "furniture": "night"}
+	"costume_shop": "night", "furniture": "night", "cucho": "night"}
 
 ## Who rides off instead of the vehicle's usual rider (Don Muzza on the pizza scooter, not Flambé).
 const RIDERS := {"pizzeria": preload("res://assets/models/npc_muzza.glb")}

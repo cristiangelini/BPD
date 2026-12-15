@@ -103,6 +103,8 @@ const PLACES := [
 	{"id": "furniture", "block": Vector2i(8, 0), "side": "s", "along": 0.0, "size": Vector3(28, 8, 24), "color": Color(0.93, 0.86, 0.72), "sign": "PLACE_FURNITURE"},
 	# The plant nursery "La Maceta Feliz", an open lot behind a low wall (allanamiento-vivero.md).
 	{"id": "nursery", "block": Vector2i(7, 5), "side": "n", "along": 0.0, "size": Vector3(40, 3, 22), "color": Color(0.45, 0.7, 0.4), "sign": "PLACE_NURSERY"},
+	# The toy store "El Trompo Loco", its fenced yard at the back (allanamiento-jugueteria.md).
+	{"id": "toy_store", "block": Vector2i(4, 5), "side": "n", "along": 0.0, "size": Vector3(22, 6, 20), "color": Color(0.98, 0.86, 0.42), "sign": "PLACE_TOY_STORE"},
 ]
 
 ## The plaza fills its block.

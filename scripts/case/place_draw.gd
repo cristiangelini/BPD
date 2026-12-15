@@ -71,6 +71,7 @@ const PLACES := {
 	"apartments": "res://scenes/levels/apartment_tower.tscn",
 	"karaoke": "res://scenes/levels/karaoke.tscn",
 	"costume_shop": "res://scenes/levels/costume_shop.tscn",
+	"toy_store": "res://scenes/levels/toy_store.tscn",
 	"prison_tunnel": "res://scenes/levels/prison_tunnel.tscn",
 	"prison_talent": "res://scenes/levels/prison_talent.tscn",
 	"prison_vip": "res://scenes/levels/prison_vip.tscn",

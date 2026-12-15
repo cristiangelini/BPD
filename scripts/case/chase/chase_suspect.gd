@@ -44,6 +44,7 @@ const MODELS := {
 	"furniture": preload("res://assets/models/npc_don_cajon.glb"),
 	"pizzeria": preload("res://assets/models/npc_muzza.glb"),
 	"nursery": preload("res://assets/models/npc_dona_hortensia.glb"),
+	"cucho": preload("res://assets/models/npc_don_cucho.glb"),
 	"dangerous": preload("res://assets/models/npc_sospechoso.glb"),
 	# The pastry contest's culprit, off his bike (escena-del-crimen.md).
 	"cook": preload("res://assets/models/npc_pastelero.glb"),
